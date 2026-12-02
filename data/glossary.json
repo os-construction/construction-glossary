@@ -1,0 +1,3195 @@
+{
+  "license": "CC BY 4.0, attribution: os.construction construction glossary, with a link to the term URL",
+  "source": "https://os.construction/resources/glossary",
+  "count": 239,
+  "terms": [
+    {
+      "term": "Acceleration",
+      "slug": "acceleration",
+      "category": "Project management",
+      "aka": [
+        "Schedule acceleration",
+        "Constructive acceleration",
+        "Directed acceleration"
+      ],
+      "definition": "Speeding up work to finish earlier than the current schedule allows, either because the owner directs it or because the owner denies a time extension the contractor was owed.",
+      "url": "https://os.construction/resources/glossary/acceleration"
+    },
+    {
+      "term": "Accounts payable",
+      "slug": "accounts-payable",
+      "category": "Accounting",
+      "aka": [
+        "AP",
+        "Payables",
+        "Trade payables",
+        "Creditors (UK)"
+      ],
+      "definition": "Money your company owes to subcontractors, suppliers and vendors for work, materials and services already billed.",
+      "url": "https://os.construction/resources/glossary/accounts-payable"
+    },
+    {
+      "term": "Accounts receivable",
+      "slug": "accounts-receivable",
+      "category": "Accounting",
+      "aka": [
+        "AR",
+        "Receivables",
+        "Contract receivables",
+        "Trade receivables",
+        "Debtors (UK)"
+      ],
+      "definition": "Money owners and clients owe your company for work you've billed, including retainage held until completion.",
+      "url": "https://os.construction/resources/glossary/accounts-receivable"
+    },
+    {
+      "term": "Accrual",
+      "slug": "accrual",
+      "category": "Accounting",
+      "aka": [
+        "Accrued cost",
+        "Cost accrual",
+        "Accrued expense",
+        "Accrual accounting",
+        "Accrual basis"
+      ],
+      "definition": "Recording a cost (or revenue) in the period it was incurred or earned, even if the invoice hasn't arrived or the cash hasn't moved.",
+      "url": "https://os.construction/resources/glossary/accrual"
+    },
+    {
+      "term": "ACH (NACHA) file",
+      "slug": "ach-nacha-file",
+      "category": "Accounting",
+      "aka": [
+        "NACHA file",
+        "ACH file",
+        "Direct deposit file",
+        "ACH batch file"
+      ],
+      "definition": "The fixed-format file your bank accepts to send electronic payments through the ACH network, such as vendor payments and payroll direct deposit.",
+      "url": "https://os.construction/resources/glossary/ach-nacha-file"
+    },
+    {
+      "term": "Activity Code",
+      "slug": "activity-code",
+      "category": "Project management",
+      "aka": [
+        "Activity code value",
+        "Code type",
+        "Schedule code",
+        "P6 activity code"
+      ],
+      "definition": "A user-defined classification, such as area, trade, phase or responsibility, assigned to schedule activities so they can be filtered, grouped and reported.",
+      "url": "https://os.construction/resources/glossary/activity-code"
+    },
+    {
+      "term": "Additional Insured",
+      "slug": "additional-insured",
+      "category": "Contracts",
+      "aka": [
+        "AI endorsement",
+        "Additional insured endorsement",
+        "CG 20 10",
+        "CG 20 37"
+      ],
+      "definition": "A party, like the GC or owner, added to someone else's liability policy by endorsement so that policy defends and covers them for claims arising from that party's work.",
+      "url": "https://os.construction/resources/glossary/additional-insured"
+    },
+    {
+      "term": "Aging report",
+      "slug": "aging-report",
+      "category": "Accounting",
+      "aka": [
+        "AR aging",
+        "AP aging",
+        "Aged receivables",
+        "Aged payables",
+        "Accounts receivable aging report",
+        "Accounts payable aging report",
+        "Aged debtors report",
+        "Aged creditors report",
+        "Aging schedule"
+      ],
+      "definition": "A report that groups open receivables or payables by how long they've been outstanding, such as current, 1–30, 31–60, 61–90 and over 90 days.",
+      "url": "https://os.construction/resources/glossary/aging-report"
+    },
+    {
+      "term": "AI Agent",
+      "slug": "ai-agent",
+      "category": "Technology",
+      "aka": [
+        "Agent",
+        "AI assistant",
+        "Agentic AI"
+      ],
+      "definition": "Software that uses an AI model to carry out multi-step tasks, like reading documents, checking data and drafting actions, toward a goal.",
+      "url": "https://os.construction/resources/glossary/ai-agent"
+    },
+    {
+      "term": "AIA G702",
+      "slug": "aia-g702",
+      "category": "Billing",
+      "aka": [
+        "G702",
+        "AIA G702 form",
+        "G-702",
+        "AIA G702-1992",
+        "Application and Certificate for Payment",
+        "AIA pay application",
+        "G702 G703",
+        "AIA payment application"
+      ],
+      "definition": "The AIA Application and Certificate for Payment: the one-page summary of a pay application, signed by the contractor and certified by the architect.",
+      "url": "https://os.construction/resources/glossary/aia-g702"
+    },
+    {
+      "term": "AIA G703",
+      "slug": "aia-g703",
+      "category": "Billing",
+      "aka": [
+        "G703",
+        "Continuation Sheet",
+        "G703 continuation sheet",
+        "AIA G703 continuation sheet",
+        "AIA continuation sheet"
+      ],
+      "definition": "The AIA Continuation Sheet: the line-by-line detail of a pay application, showing progress and retainage for each schedule of values item.",
+      "url": "https://os.construction/resources/glossary/aia-g703"
+    },
+    {
+      "term": "Allowance",
+      "slug": "allowance",
+      "category": "Contracts",
+      "aka": [
+        "Cash allowance",
+        "Allowance item",
+        "Provisional sum",
+        "Prime cost sum"
+      ],
+      "definition": "A placeholder amount in the contract for a specific item not fully defined at bid time, reconciled against actual cost later.",
+      "url": "https://os.construction/resources/glossary/allowance"
+    },
+    {
+      "term": "API (Application Programming Interface)",
+      "slug": "api",
+      "category": "Technology",
+      "aka": [
+        "API",
+        "REST API",
+        "Integration"
+      ],
+      "definition": "A defined way for software systems to request and exchange data with each other without manual export and import.",
+      "url": "https://os.construction/resources/glossary/api"
+    },
+    {
+      "term": "Architect's Supplemental Instructions (ASI)",
+      "slug": "asi",
+      "category": "Project management",
+      "aka": [
+        "ASI",
+        "AIA G710",
+        "G710",
+        "Supplemental instruction",
+        "Architect's supplemental instruction"
+      ],
+      "definition": "AIA G710 Architect's Supplemental Instructions (ASI): the architect's written instruction that clarifies the contract documents or orders a minor change with no change in contract sum or time.",
+      "url": "https://os.construction/resources/glossary/asi"
+    },
+    {
+      "term": "As-Built Drawings",
+      "slug": "as-built-drawings",
+      "category": "Field",
+      "aka": [
+        "As-builts",
+        "Record drawings",
+        "Redlines",
+        "As-constructed drawings",
+        "As-installed drawings"
+      ],
+      "definition": "Drawings marked up to show how the project was actually built, including every field change from the original design.",
+      "url": "https://os.construction/resources/glossary/as-built-drawings"
+    },
+    {
+      "term": "ASC 606",
+      "slug": "asc-606",
+      "category": "Accounting",
+      "aka": [
+        "Topic 606",
+        "Revenue from Contracts with Customers"
+      ],
+      "definition": "The US GAAP standard for revenue from contracts with customers, which governs how contractors recognize revenue over time on construction contracts.",
+      "url": "https://os.construction/resources/glossary/asc-606"
+    },
+    {
+      "term": "Assignments View",
+      "slug": "assignments-view",
+      "category": "Project management",
+      "aka": [
+        "Assignments window",
+        "Resource assignments grid"
+      ],
+      "definition": "A schedule view with one row per resource assignment across all activities, showing units, costs, rates, dates and curves, for reviewing and editing resource loading in bulk.",
+      "url": "https://os.construction/resources/glossary/assignments-view"
+    },
+    {
+      "term": "Audit Trail",
+      "slug": "audit-trail",
+      "category": "Technology",
+      "aka": [
+        "Audit log",
+        "Change history"
+      ],
+      "definition": "A permanent, time-stamped record of who created, changed or approved each piece of data, and what it was before.",
+      "url": "https://os.construction/resources/glossary/audit-trail"
+    },
+    {
+      "term": "Average Deal Size",
+      "slug": "average-deal-size",
+      "category": "Analytics",
+      "aka": [
+        "Average win size",
+        "Average contract award"
+      ],
+      "definition": "Total value of won pursuits divided by the number won: the typical size of the work you actually land.",
+      "url": "https://os.construction/resources/glossary/average-deal-size"
+    },
+    {
+      "term": "Back charge",
+      "slug": "back-charge",
+      "category": "Accounting",
+      "aka": [
+        "Backcharge",
+        "Back-charge",
+        "Contra charge",
+        "Charge-back"
+      ],
+      "definition": "A charge a contractor issues to a subcontractor or supplier for costs it incurred because of their defective work, damage, cleanup or failure to perform.",
+      "url": "https://os.construction/resources/glossary/back-charge"
+    },
+    {
+      "term": "Backlog",
+      "slug": "backlog",
+      "category": "Analytics",
+      "aka": [
+        "Contract backlog",
+        "Work on hand",
+        "Remaining performance obligations"
+      ],
+      "definition": "Contracted revenue not yet earned: the work a contractor has signed but not yet performed.",
+      "url": "https://os.construction/resources/glossary/backlog"
+    },
+    {
+      "term": "Backup withholding",
+      "slug": "backup-withholding",
+      "category": "Accounting",
+      "aka": [
+        "BWH"
+      ],
+      "definition": "Withholding 24% of a reportable payment to a vendor who hasn't provided a valid taxpayer identification number, and remitting it to the IRS.",
+      "url": "https://os.construction/resources/glossary/backup-withholding"
+    },
+    {
+      "term": "Ball in Court",
+      "slug": "ball-in-court",
+      "category": "Project management",
+      "aka": [
+        "BIC",
+        "Ball-in-court",
+        "Next action owner"
+      ],
+      "definition": "Who has to act next on an RFI, submittal, punch item or other open record, so the item never waits without an owner.",
+      "url": "https://os.construction/resources/glossary/ball-in-court"
+    },
+    {
+      "term": "Bank reconciliation",
+      "slug": "bank-reconciliation",
+      "category": "Accounting",
+      "aka": [
+        "Bank rec",
+        "Cash reconciliation",
+        "Bank reconciliation statement"
+      ],
+      "definition": "Proving that the cash balance in your books agrees with the bank statement, after accounting for deposits in transit and outstanding checks.",
+      "url": "https://os.construction/resources/glossary/bank-reconciliation"
+    },
+    {
+      "term": "Bid Bond",
+      "slug": "bid-bond",
+      "category": "Contracts",
+      "aka": [
+        "Bid security",
+        "Proposal bond",
+        "Bid guarantee",
+        "Bid guarantee bond",
+        "Tender bond",
+        "Tender guarantee"
+      ],
+      "definition": "A surety bond submitted with a bid that guarantees the bidder will sign the contract and provide performance and payment bonds if awarded.",
+      "url": "https://os.construction/resources/glossary/bid-bond"
+    },
+    {
+      "term": "Bid Leveling",
+      "slug": "bid-leveling",
+      "category": "Project management",
+      "aka": [
+        "Bid tabulation",
+        "Scope leveling",
+        "Bid tab",
+        "Tender analysis",
+        "Tender comparison",
+        "Bid levelling"
+      ],
+      "definition": "Comparing subcontractor bids line by line, adjusting for scope gaps and exclusions, so they can be judged on equal terms.",
+      "url": "https://os.construction/resources/glossary/bid-leveling"
+    },
+    {
+      "term": "Bid Margin",
+      "slug": "bid-margin",
+      "category": "Analytics",
+      "aka": [
+        "Margin at bid",
+        "Bid gross margin",
+        "Estimated margin at bid",
+        "Bid-day margin",
+        "Fade from bid",
+        "Fade vs bid",
+        "Fade against bid"
+      ],
+      "definition": "The gross margin a job was priced to earn on bid day: bid contract value less estimated cost, divided by the bid contract value.",
+      "url": "https://os.construction/resources/glossary/bid-margin"
+    },
+    {
+      "term": "Bonding capacity",
+      "slug": "bonding-capacity",
+      "category": "Accounting",
+      "aka": [
+        "Bonding capacity construction",
+        "Surety capacity",
+        "Bonding line",
+        "Bond line",
+        "Bonding limit",
+        "Bond program",
+        "Surety credit",
+        "Single and aggregate limits",
+        "Bonding capability"
+      ],
+      "definition": "The maximum single-job and total work-on-hand a surety will bond for a contractor, based mainly on its financial strength and track record.",
+      "url": "https://os.construction/resources/glossary/bonding-capacity"
+    },
+    {
+      "term": "Building Information Modeling (BIM)",
+      "slug": "bim",
+      "category": "Technology",
+      "aka": [
+        "BIM",
+        "3D model",
+        "Building information model",
+        "Building information management",
+        "Information model"
+      ],
+      "definition": "A process of creating and managing a shared 3D model of a building that carries data about its parts, not just geometry.",
+      "url": "https://os.construction/resources/glossary/bim"
+    },
+    {
+      "term": "Building Permit",
+      "slug": "building-permit",
+      "category": "Field",
+      "aka": [
+        "Construction permit",
+        "Permit to build",
+        "Trade permit"
+      ],
+      "definition": "Written permission from the local building authority to construct, alter or demolish a building, issued after plan review and subject to inspections and conditions.",
+      "url": "https://os.construction/resources/glossary/building-permit"
+    },
+    {
+      "term": "Bulletin",
+      "slug": "bulletin",
+      "category": "Project management",
+      "aka": [
+        "Design bulletin",
+        "Drawing revision",
+        "Proposal request"
+      ],
+      "definition": "A package of revised drawings and specifications the design team issues during construction, often with a request to price the changes.",
+      "url": "https://os.construction/resources/glossary/bulletin"
+    },
+    {
+      "term": "Buyout",
+      "slug": "buyout",
+      "category": "Project management",
+      "aka": [
+        "Project buyout",
+        "Procurement",
+        "Subcontract buyout",
+        "Construction buyout process",
+        "Buyout log"
+      ],
+      "definition": "The process after award of turning the estimate into signed subcontracts and purchase orders, locking in actual costs and scope for each trade.",
+      "url": "https://os.construction/resources/glossary/buyout"
+    },
+    {
+      "term": "Buyout Savings",
+      "slug": "buyout-savings",
+      "category": "Accounting",
+      "aka": [
+        "Buyout variance",
+        "Procurement savings",
+        "Buyout gain",
+        "Buyout loss"
+      ],
+      "definition": "The difference between a trade's budgeted cost and the actual amount committed at buyout, positive when the subcontract or PO comes in under budget.",
+      "url": "https://os.construction/resources/glossary/buyout-savings"
+    },
+    {
+      "term": "Cash Flow Curve",
+      "slug": "cash-flow-curve",
+      "category": "Billing",
+      "aka": [
+        "Cash curve",
+        "Project cash curve",
+        "Job cash curve",
+        "Cost-loaded cash curve",
+        "Cash flow S-curve",
+        "Cumulative cash curve",
+        "S-curve"
+      ],
+      "definition": "A job's cumulative cash position over time, from the first cost paid to the last retainage collected: negative while you fund the work, positive once billing catches up.",
+      "url": "https://os.construction/resources/glossary/cash-flow-curve"
+    },
+    {
+      "term": "Cash-basis accounting",
+      "slug": "cash-basis-accounting",
+      "category": "Accounting",
+      "aka": [
+        "Cash basis",
+        "Cash method"
+      ],
+      "definition": "Recording revenue when cash is received and expenses when cash is paid, rather than when they are earned or incurred.",
+      "url": "https://os.construction/resources/glossary/cash-basis-accounting"
+    },
+    {
+      "term": "Certificate of Insurance (COI)",
+      "slug": "certificate-of-insurance",
+      "category": "Contracts",
+      "aka": [
+        "COI",
+        "ACORD 25",
+        "Insurance certificate"
+      ],
+      "definition": "A one-page summary, usually on an ACORD 25 form, that shows a contractor's insurance coverages, limits and policy dates.",
+      "url": "https://os.construction/resources/glossary/certificate-of-insurance"
+    },
+    {
+      "term": "Certificate of Occupancy (CO)",
+      "slug": "certificate-of-occupancy",
+      "category": "Project management",
+      "aka": [
+        "CofO",
+        "C of O",
+        "Occupancy permit",
+        "Use and occupancy certificate",
+        "Completion certificate"
+      ],
+      "definition": "The document a local building authority issues stating a building complies with codes and approved plans and may legally be occupied.",
+      "url": "https://os.construction/resources/glossary/certificate-of-occupancy"
+    },
+    {
+      "term": "Certified payroll",
+      "slug": "certified-payroll",
+      "category": "Accounting",
+      "aka": [
+        "WH-347",
+        "Certified payroll report",
+        "CPR"
+      ],
+      "definition": "A weekly payroll report, signed under penalty of law, that proves workers on a prevailing wage job were paid the required wages and fringes.",
+      "url": "https://os.construction/resources/glossary/certified-payroll"
+    },
+    {
+      "term": "Change Event",
+      "slug": "change-event",
+      "category": "Project management",
+      "aka": [
+        "Potential change",
+        "Change issue",
+        "Change event log"
+      ],
+      "definition": "Any occurrence on a project that might change cost, scope or schedule, logged before anyone knows whether it will become a change order.",
+      "url": "https://os.construction/resources/glossary/change-event"
+    },
+    {
+      "term": "Change Feed",
+      "slug": "change-feed",
+      "category": "Technology",
+      "aka": [
+        "Activity feed",
+        "Schedule change feed",
+        "What changed since you last looked"
+      ],
+      "definition": "A running, newest-first list of what happened to a shared record, such as a schedule's saves, calculations, baselines, imports and discussion, with who did it and what changed.",
+      "url": "https://os.construction/resources/glossary/change-feed"
+    },
+    {
+      "term": "Change Order (CO)",
+      "slug": "change-order",
+      "category": "Project management",
+      "aka": [
+        "CO",
+        "Contract modification",
+        "AIA G701",
+        "Variation",
+        "Variation order",
+        "Change order form"
+      ],
+      "definition": "A signed agreement between owner and contractor that changes the contract scope, price, time, or a combination of them.",
+      "url": "https://os.construction/resources/glossary/change-order"
+    },
+    {
+      "term": "Chart of accounts",
+      "slug": "chart-of-accounts",
+      "category": "Accounting",
+      "aka": [
+        "COA",
+        "Account list",
+        "Construction chart of accounts",
+        "General ledger accounts",
+        "Nominal ledger codes",
+        "Nominal codes"
+      ],
+      "definition": "The numbered list of every account a company posts to, grouped into assets, liabilities, equity, revenue and expenses.",
+      "url": "https://os.construction/resources/glossary/chart-of-accounts"
+    },
+    {
+      "term": "Closeout",
+      "slug": "closeout",
+      "category": "Project management",
+      "aka": [
+        "Project closeout",
+        "Contract closeout",
+        "Handover",
+        "Project handover"
+      ],
+      "definition": "The final phase of a project: work finished, documents delivered, final payments and lien waivers exchanged, and the job closed financially.",
+      "url": "https://os.construction/resources/glossary/closeout"
+    },
+    {
+      "term": "Commissioning (Cx)",
+      "slug": "commissioning",
+      "category": "Project management",
+      "aka": [
+        "Cx",
+        "Building commissioning",
+        "Functional performance testing",
+        "Cx commissioning",
+        "Construction commissioning"
+      ],
+      "definition": "A quality process that verifies building systems are designed, installed, tested and operating to meet the owner's requirements.",
+      "url": "https://os.construction/resources/glossary/commissioning"
+    },
+    {
+      "term": "Commitment",
+      "slug": "commitment",
+      "category": "Accounting",
+      "aka": [
+        "Committed cost",
+        "Committed costs",
+        "Commitment in construction",
+        "Open commitment",
+        "Remaining commitment",
+        "Uninvoiced commitment",
+        "Commitments (subcontracts and POs)"
+      ],
+      "definition": "A contractual obligation to spend money, such as a subcontract or purchase order, tracked against the budget before any invoice arrives.",
+      "url": "https://os.construction/resources/glossary/commitment"
+    },
+    {
+      "term": "Completed-Contract Method",
+      "slug": "completed-contract-method",
+      "category": "Accounting",
+      "aka": [
+        "CCM",
+        "Completed contract"
+      ],
+      "definition": "An accounting method that recognizes all revenue and profit on a contract only when the job is complete, holding costs and billings on the balance sheet until then.",
+      "url": "https://os.construction/resources/glossary/completed-contract-method"
+    },
+    {
+      "term": "Conditional Lien Waiver",
+      "slug": "conditional-lien-waiver",
+      "category": "Billing",
+      "aka": [
+        "Conditional waiver",
+        "Conditional lien release",
+        "Conditional waiver and release",
+        "Conditional waiver and release on progress payment",
+        "Conditional waiver and release on final payment",
+        "Conditional progress waiver",
+        "Conditional final waiver",
+        "Conditional release"
+      ],
+      "definition": "A lien waiver that only takes effect once the stated payment is actually received and clears.",
+      "url": "https://os.construction/resources/glossary/conditional-lien-waiver"
+    },
+    {
+      "term": "Consolidation",
+      "slug": "financial-consolidation",
+      "category": "Accounting",
+      "aka": [
+        "Consolidated financial statements",
+        "Eliminations",
+        "Group accounts"
+      ],
+      "definition": "Combining the financial statements of several entities into one set for the group, eliminating intercompany balances and transactions.",
+      "url": "https://os.construction/resources/glossary/financial-consolidation"
+    },
+    {
+      "term": "Construction Change Directive (CCD)",
+      "slug": "construction-change-directive",
+      "category": "Contracts",
+      "aka": [
+        "CCD",
+        "Change directive",
+        "AIA G714"
+      ],
+      "definition": "A written order from the owner directing a change in the work before owner and contractor agree on price or time.",
+      "url": "https://os.construction/resources/glossary/construction-change-directive"
+    },
+    {
+      "term": "Construction Manager at Risk (CMAR)",
+      "slug": "cm-at-risk",
+      "category": "Contracts",
+      "aka": [
+        "CMAR",
+        "CM at risk",
+        "CM@R",
+        "CMR",
+        "Construction manager at-risk",
+        "CM/GC",
+        "CM as constructor",
+        "CMc",
+        "Construction manager/general contractor"
+      ],
+      "definition": "A delivery method where the CM gives preconstruction advice, then commits to building the project for a guaranteed maximum price.",
+      "url": "https://os.construction/resources/glossary/cm-at-risk"
+    },
+    {
+      "term": "Constructive Change",
+      "slug": "constructive-change",
+      "category": "Contracts",
+      "aka": [
+        "Informal change",
+        "Implied change"
+      ],
+      "definition": "A change to the work the owner causes through words or conduct without issuing a formal change order, which can still entitle the contractor to more time or money.",
+      "url": "https://os.construction/resources/glossary/constructive-change"
+    },
+    {
+      "term": "Contingency",
+      "slug": "contingency",
+      "category": "Contracts",
+      "aka": [
+        "Construction contingency",
+        "Owner contingency",
+        "Contractor contingency",
+        "Design contingency",
+        "Contingency drawdown",
+        "Risk allowance"
+      ],
+      "definition": "Money set aside in a budget or contract to cover unknown costs and risks that are expected but can't be pinned down yet.",
+      "url": "https://os.construction/resources/glossary/contingency"
+    },
+    {
+      "term": "Contract asset",
+      "slug": "contract-asset",
+      "category": "Accounting",
+      "aka": [
+        "Underbillings",
+        "Underbilling",
+        "Costs and estimated earnings in excess of billings",
+        "CIEB",
+        "Costs in excess",
+        "Unbilled revenue",
+        "Unbilled receivables",
+        "Amounts recoverable on contracts",
+        "Contract asset ASC 606"
+      ],
+      "definition": "Under ASC 606, revenue you have earned on a contract but not yet billed: in construction, the underbilling, or costs and estimated earnings in excess of billings.",
+      "url": "https://os.construction/resources/glossary/contract-asset"
+    },
+    {
+      "term": "Contract liability",
+      "slug": "contract-liability",
+      "category": "Accounting",
+      "aka": [
+        "Contract liabilities",
+        "Overbillings",
+        "Overbilling",
+        "Billings in excess of costs and estimated earnings",
+        "BIEC",
+        "Billings in excess",
+        "Deferred revenue",
+        "Unearned revenue",
+        "Contract liability ASC 606"
+      ],
+      "definition": "Under ASC 606, amounts billed or received before the revenue is earned: in construction, the overbilling, or billings in excess of costs and estimated earnings.",
+      "url": "https://os.construction/resources/glossary/contract-liability"
+    },
+    {
+      "term": "Control account",
+      "slug": "control-account",
+      "category": "Accounting",
+      "aka": [
+        "Controlling account",
+        "GL control account"
+      ],
+      "definition": "A general ledger account whose balance must equal the total of a subledger, such as accounts payable or accounts receivable.",
+      "url": "https://os.construction/resources/glossary/control-account"
+    },
+    {
+      "term": "Cost code",
+      "slug": "cost-code",
+      "category": "Accounting",
+      "aka": [
+        "Phase code",
+        "Cost item",
+        "Job cost code"
+      ],
+      "definition": "A code that classifies a cost by type of work, and usually by cost type, so budgets and actuals can be compared at a useful level of detail.",
+      "url": "https://os.construction/resources/glossary/cost-code"
+    },
+    {
+      "term": "Cost report",
+      "slug": "cost-report",
+      "category": "Analytics",
+      "aka": [
+        "Job cost report",
+        "Budget vs. actual report",
+        "Cost-to-complete report",
+        "Cost reporting",
+        "Project cost report",
+        "Cost value reconciliation",
+        "CVR"
+      ],
+      "definition": "A job report showing, by cost code, the original and revised budget, committed cost, actual cost, cost-to-complete, forecast and variance.",
+      "url": "https://os.construction/resources/glossary/cost-report"
+    },
+    {
+      "term": "Cost-Plus Contract",
+      "slug": "cost-plus",
+      "category": "Contracts",
+      "aka": [
+        "Cost plus contract",
+        "Cost-reimbursable",
+        "Cost plus fee",
+        "Cost of the work plus a fee",
+        "CPFF"
+      ],
+      "definition": "A contract where the owner reimburses the contractor's actual costs plus a fee, either a percentage or a fixed amount.",
+      "url": "https://os.construction/resources/glossary/cost-plus"
+    },
+    {
+      "term": "Cost-to-complete",
+      "slug": "cost-to-complete",
+      "category": "Analytics",
+      "aka": [
+        "CTC",
+        "Estimate to complete",
+        "ETC"
+      ],
+      "definition": "The estimated remaining cost to finish a job, based on remaining commitments, remaining labor and known risks, not just budget minus actuals.",
+      "url": "https://os.construction/resources/glossary/cost-to-complete"
+    },
+    {
+      "term": "Cost-to-cost method",
+      "slug": "cost-to-cost-method",
+      "category": "Accounting",
+      "aka": [
+        "Cost-to-cost",
+        "Input method",
+        "POC cost-to-cost",
+        "Cost-to-cost percentage of completion",
+        "Cost-to-cost percent complete",
+        "Cost incurred method"
+      ],
+      "definition": "Measuring a contract's progress as cost incurred to date divided by estimated total cost, then recognizing that percentage of the contract price as revenue.",
+      "url": "https://os.construction/resources/glossary/cost-to-cost-method"
+    },
+    {
+      "term": "Critical Path",
+      "slug": "critical-path",
+      "category": "Project management",
+      "aka": [
+        "CPM",
+        "Critical path method",
+        "Critical path schedule",
+        "Critical path analysis",
+        "CPM schedule",
+        "CPM scheduling",
+        "Driving path"
+      ],
+      "definition": "The driving sequence of activities that determines a selected completion milestone under the schedule's logic, calendars, and settings.",
+      "url": "https://os.construction/resources/glossary/critical-path"
+    },
+    {
+      "term": "CSI MasterFormat",
+      "slug": "csi-masterformat",
+      "category": "Accounting",
+      "aka": [
+        "MasterFormat",
+        "CSI divisions",
+        "CSI codes",
+        "Spec sections"
+      ],
+      "definition": "The Construction Specifications Institute's standard numbering system that organizes specifications into divisions like 03 Concrete and 26 Electrical.",
+      "url": "https://os.construction/resources/glossary/csi-masterformat"
+    },
+    {
+      "term": "Daily Log",
+      "slug": "daily-log",
+      "category": "Field",
+      "aka": [
+        "Daily report",
+        "Daily diary",
+        "Superintendent's log",
+        "Site diary",
+        "Daily site report",
+        "Construction daily report",
+        "Daily field report",
+        "Site daily"
+      ],
+      "definition": "The superintendent's dated record of each day on site: weather, manpower, work performed, deliveries, inspections, visitors, delays and issues.",
+      "url": "https://os.construction/resources/glossary/daily-log"
+    },
+    {
+      "term": "Data Date",
+      "slug": "data-date",
+      "category": "Project management",
+      "aka": [
+        "Status date",
+        "Schedule status cutoff",
+        "Status cutoff",
+        "Time now",
+        "Progress date"
+      ],
+      "definition": "The status cutoff separating recorded progress from the remaining work forecast in a schedule update.",
+      "url": "https://os.construction/resources/glossary/data-date"
+    },
+    {
+      "term": "Davis-Bacon Act",
+      "slug": "davis-bacon",
+      "category": "Contracts",
+      "aka": [
+        "Davis-Bacon",
+        "DBA",
+        "Davis-Bacon and Related Acts",
+        "DBRA"
+      ],
+      "definition": "US federal law requiring locally prevailing wages and fringe benefits on federally funded or assisted construction contracts over $2,000.",
+      "url": "https://os.construction/resources/glossary/davis-bacon"
+    },
+    {
+      "term": "DCMA 14-Point Assessment",
+      "slug": "dcma-14-point-assessment",
+      "category": "Project management",
+      "aka": [
+        "DCMA 14",
+        "14-point schedule check",
+        "DCMA-EA PAM 200.1"
+      ],
+      "definition": "Fourteen schedule-quality screening metrics (logic, leads, lags, constraints, float, durations, dates, resources, missed tasks, CPT, CPLI and BEI) from DCMA guidance.",
+      "url": "https://os.construction/resources/glossary/dcma-14-point-assessment"
+    },
+    {
+      "term": "Delay Claim",
+      "slug": "delay-claim",
+      "category": "Contracts",
+      "aka": [
+        "Time impact claim",
+        "Extension of time request",
+        "EOT claim",
+        "Loss and expense claim"
+      ],
+      "definition": "A documented request for contractual relief associated with delay, supported by records, schedule analysis, and the applicable contract.",
+      "url": "https://os.construction/resources/glossary/delay-claim"
+    },
+    {
+      "term": "Depreciation",
+      "slug": "depreciation",
+      "category": "Accounting",
+      "aka": [
+        "Book depreciation",
+        "Accumulated depreciation",
+        "Capital cost allowance (Canadian tax depreciation)"
+      ],
+      "definition": "Spreading the cost of a long-lived asset, such as construction equipment, over the years it is used, as an expense each period.",
+      "url": "https://os.construction/resources/glossary/depreciation"
+    },
+    {
+      "term": "Design-Bid-Build",
+      "slug": "design-bid-build",
+      "category": "Contracts",
+      "aka": [
+        "DBB",
+        "Design bid build",
+        "Design/bid/build",
+        "Hard bid",
+        "Traditional delivery",
+        "Design-bid-build method",
+        "Traditional procurement",
+        "Competitive sealed bidding"
+      ],
+      "definition": "The traditional delivery method: the owner hires a designer to complete the drawings, bids them to contractors, then signs a separate construction contract.",
+      "url": "https://os.construction/resources/glossary/design-bid-build"
+    },
+    {
+      "term": "Design-Build",
+      "slug": "design-build",
+      "category": "Contracts",
+      "aka": [
+        "DB",
+        "Design/build",
+        "Design + build",
+        "Single-source delivery",
+        "Design-build method",
+        "Designbuild",
+        "Design and build",
+        "D&B"
+      ],
+      "definition": "A delivery method where one entity holds a single contract with the owner for both design and construction.",
+      "url": "https://os.construction/resources/glossary/design-build"
+    },
+    {
+      "term": "Differing Site Conditions",
+      "slug": "differing-site-conditions",
+      "category": "Contracts",
+      "aka": [
+        "DSC",
+        "Changed conditions",
+        "Concealed conditions",
+        "Unforeseen conditions",
+        "Unforeseen ground conditions"
+      ],
+      "definition": "Physical conditions at the site that differ materially from the contract documents or from what's normally encountered, entitling the contractor to an adjustment.",
+      "url": "https://os.construction/resources/glossary/differing-site-conditions"
+    },
+    {
+      "term": "Digital Twin",
+      "slug": "digital-twin",
+      "category": "Technology",
+      "aka": [
+        "Project twin",
+        "Asset twin"
+      ],
+      "definition": "A digital model of a physical asset or project that stays connected to real-world data, so it reflects current conditions.",
+      "url": "https://os.construction/resources/glossary/digital-twin"
+    },
+    {
+      "term": "Double-entry accounting",
+      "slug": "double-entry-accounting",
+      "category": "Accounting",
+      "aka": [
+        "Double-entry bookkeeping",
+        "Debits and credits"
+      ],
+      "definition": "The bookkeeping system in which every transaction is recorded as equal debits and credits, so the books always balance.",
+      "url": "https://os.construction/resources/glossary/double-entry-accounting"
+    },
+    {
+      "term": "Duration Type",
+      "slug": "duration-type",
+      "category": "Project management",
+      "aka": [
+        "Fixed Duration and Units/Time",
+        "Fixed Duration and Units",
+        "Fixed Units",
+        "Fixed Units/Time"
+      ],
+      "definition": "A P6 activity setting that decides which of duration, units and units per time is recalculated when one of the others is edited.",
+      "url": "https://os.construction/resources/glossary/duration-type"
+    },
+    {
+      "term": "Earned revenue",
+      "slug": "earned-revenue",
+      "category": "Accounting",
+      "aka": [
+        "Revenue earned",
+        "Recognized revenue",
+        "Earned to date",
+        "Earned revenue to date"
+      ],
+      "definition": "The portion of contract value a contractor has earned to date, typically percent complete times total contract value.",
+      "url": "https://os.construction/resources/glossary/earned-revenue"
+    },
+    {
+      "term": "Earned Value Technique",
+      "slug": "earned-value-technique",
+      "category": "Project management",
+      "aka": [
+        "EV technique",
+        "Performance percent complete",
+        "Earned value method"
+      ],
+      "definition": "The rule that decides how much of an activity's budget counts as earned at a given point of progress, such as percent complete, 0/100 or 50/50.",
+      "url": "https://os.construction/resources/glossary/earned-value-technique"
+    },
+    {
+      "term": "Equipment costing",
+      "slug": "equipment-costing",
+      "category": "Accounting",
+      "aka": [
+        "Equipment cost accounting",
+        "Equipment rates",
+        "Internal equipment billing",
+        "Plant costing"
+      ],
+      "definition": "Charging owned or rented equipment to jobs at rates that recover its full cost of ownership and operation.",
+      "url": "https://os.construction/resources/glossary/equipment-costing"
+    },
+    {
+      "term": "ERP (Enterprise Resource Planning)",
+      "slug": "erp",
+      "category": "Technology",
+      "aka": [
+        "ERP",
+        "Construction ERP",
+        "Accounting system"
+      ],
+      "definition": "Software that runs a company's core business processes, like accounting, payroll, purchasing and job cost, on one database.",
+      "url": "https://os.construction/resources/glossary/erp"
+    },
+    {
+      "term": "Escalation Clause",
+      "slug": "escalation-clause",
+      "category": "Contracts",
+      "aka": [
+        "Price escalation clause",
+        "Price adjustment clause",
+        "Material escalation clause",
+        "Fluctuations clause"
+      ],
+      "definition": "A contract provision that adjusts the price when the cost of specified materials or labor rises (or falls) beyond a set threshold after bid.",
+      "url": "https://os.construction/resources/glossary/escalation-clause"
+    },
+    {
+      "term": "Estimate at completion",
+      "slug": "estimate-at-completion",
+      "category": "Analytics",
+      "aka": [
+        "EAC",
+        "Estimated total cost",
+        "Projected final cost",
+        "Forecast at completion",
+        "Estimated cost at completion",
+        "Anticipated final cost",
+        "AFC"
+      ],
+      "definition": "The forecast total cost of a job when finished: cost to date plus estimated cost to complete.",
+      "url": "https://os.construction/resources/glossary/estimate-at-completion"
+    },
+    {
+      "term": "Expected Finish",
+      "slug": "expected-finish",
+      "category": "Project management",
+      "aka": [
+        "Expected finish date",
+        "Use expected finish dates",
+        "Expected end date"
+      ],
+      "definition": "A date the scheduler enters for when an activity is expected to finish; with the project's Use expected finish dates option on, the calculation fits the activity's remaining work to end on it.",
+      "url": "https://os.construction/resources/glossary/expected-finish"
+    },
+    {
+      "term": "FICA",
+      "slug": "fica",
+      "category": "Accounting",
+      "aka": [
+        "Social Security and Medicare tax",
+        "Payroll tax",
+        "OASDI"
+      ],
+      "definition": "The Federal Insurance Contributions Act taxes, Social Security and Medicare, paid by both employee and employer on wages.",
+      "url": "https://os.construction/resources/glossary/fica"
+    },
+    {
+      "term": "Field Mode (Offline Sync)",
+      "slug": "field-mode",
+      "category": "Field",
+      "aka": [
+        "Offline sync",
+        "Offline schedule",
+        "Offline progress capture",
+        "Offline queue"
+      ],
+      "definition": "A way to keep a schedule on a phone, record progress on site without signal, and sync the updates as one new version when the connection returns.",
+      "url": "https://os.construction/resources/glossary/field-mode"
+    },
+    {
+      "term": "Field Order",
+      "slug": "field-order",
+      "category": "Field",
+      "aka": [
+        "Field directive",
+        "Field work order",
+        "Minor change in the work",
+        "Field work directive",
+        "Site instruction"
+      ],
+      "definition": "A written order issued in the field directing a contractor to do specific work right away, usually minor, with price and time settled afterward if needed.",
+      "url": "https://os.construction/resources/glossary/field-order"
+    },
+    {
+      "term": "Final Completion",
+      "slug": "final-completion",
+      "category": "Contracts",
+      "aka": [
+        "Final acceptance",
+        "Project completion",
+        "Final completion and final payment"
+      ],
+      "definition": "The point when all contract work, punch list and closeout requirements are done and final payment becomes due.",
+      "url": "https://os.construction/resources/glossary/final-completion"
+    },
+    {
+      "term": "Financial Period",
+      "slug": "financial-period",
+      "category": "Project management",
+      "aka": [
+        "Financial period calendar",
+        "Reporting period"
+      ],
+      "definition": "A named date range, usually a month, that a schedule's actual units and costs are stored into, so cost performance can be reported per period rather than only to date.",
+      "url": "https://os.construction/resources/glossary/financial-period"
+    },
+    {
+      "term": "Fiscal period",
+      "slug": "fiscal-period",
+      "category": "Accounting",
+      "aka": [
+        "Accounting period",
+        "Posting period",
+        "Fiscal month"
+      ],
+      "definition": "A defined slice of the fiscal year, usually a month, that entries post into and that can be opened, soft-closed or closed.",
+      "url": "https://os.construction/resources/glossary/fiscal-period"
+    },
+    {
+      "term": "Float",
+      "slug": "float",
+      "category": "Project management",
+      "aka": [
+        "Slack",
+        "Total float",
+        "Free float",
+        "Schedule float",
+        "Float time",
+        "Total slack",
+        "Free slack",
+        "Negative float",
+        "Project float"
+      ],
+      "definition": "Calculated timing flexibility: total float relates to the schedule's late-date limit; free float relates to a successor's early start.",
+      "url": "https://os.construction/resources/glossary/float"
+    },
+    {
+      "term": "Flow-Down Clause",
+      "slug": "flow-down-clause",
+      "category": "Contracts",
+      "aka": [
+        "Flowdown",
+        "Conduit clause",
+        "Incorporation by reference",
+        "Back-to-back terms"
+      ],
+      "definition": "A subcontract provision that binds the subcontractor to the GC's obligations under the prime contract, as they apply to the sub's work.",
+      "url": "https://os.construction/resources/glossary/flow-down-clause"
+    },
+    {
+      "term": "Force Majeure",
+      "slug": "force-majeure",
+      "category": "Contracts",
+      "aka": [
+        "Act of God",
+        "Excusable delay",
+        "Uncontrollable event"
+      ],
+      "definition": "A contract clause that excuses delay (and sometimes performance) caused by events beyond either party's control, like severe weather, war or epidemics.",
+      "url": "https://os.construction/resources/glossary/force-majeure"
+    },
+    {
+      "term": "Form 1099-NEC",
+      "slug": "form-1099-nec",
+      "category": "Accounting",
+      "aka": [
+        "1099",
+        "1099-NEC",
+        "Nonemployee compensation"
+      ],
+      "definition": "The IRS information return for reporting payments to non-employees, such as subcontractors, for services in the course of your business.",
+      "url": "https://os.construction/resources/glossary/form-1099-nec"
+    },
+    {
+      "term": "Form W-9",
+      "slug": "form-w-9",
+      "category": "Accounting",
+      "aka": [
+        "W-9",
+        "Request for Taxpayer Identification Number"
+      ],
+      "definition": "The IRS form a vendor gives you to certify its name, entity type and taxpayer identification number, used for 1099 reporting.",
+      "url": "https://os.construction/resources/glossary/form-w-9"
+    },
+    {
+      "term": "FUTA and SUTA",
+      "slug": "futa-and-suta",
+      "category": "Accounting",
+      "aka": [
+        "Federal unemployment tax",
+        "State unemployment tax",
+        "SUI"
+      ],
+      "definition": "Federal and state unemployment taxes paid by employers on a limited amount of each employee's wages.",
+      "url": "https://os.construction/resources/glossary/futa-and-suta"
+    },
+    {
+      "term": "General conditions",
+      "slug": "general-conditions",
+      "category": "Accounting",
+      "aka": [
+        "GCs",
+        "General conditions costs",
+        "Jobsite overhead",
+        "Field overhead",
+        "General requirements",
+        "Division 01 costs",
+        "General Conditions of the Contract",
+        "AIA A201",
+        "Preliminaries",
+        "Prelims"
+      ],
+      "definition": "In construction, either the contract document that sets the parties' general rights and duties (such as AIA A201), or the job-specific costs of running the site that aren't tied to one trade: staff, field office, temporary facilities and cleanup.",
+      "url": "https://os.construction/resources/glossary/general-conditions"
+    },
+    {
+      "term": "General Contractor",
+      "slug": "general-contractor",
+      "category": "Contracts",
+      "aka": [
+        "GC",
+        "General contractor",
+        "Prime contractor",
+        "Main contractor",
+        "Principal contractor",
+        "Builder",
+        "General building contractor"
+      ],
+      "definition": "The company that holds the prime construction contract with the owner and is responsible for building the whole project, usually by managing subcontractors, suppliers and its own crews.",
+      "url": "https://os.construction/resources/glossary/general-contractor"
+    },
+    {
+      "term": "General ledger",
+      "slug": "general-ledger",
+      "category": "Accounting",
+      "aka": [
+        "GL",
+        "Book of record",
+        "Nominal ledger"
+      ],
+      "definition": "The complete record of every financial transaction a company posts, organized by account, from which the trial balance and financial statements are built.",
+      "url": "https://os.construction/resources/glossary/general-ledger"
+    },
+    {
+      "term": "Gross profit",
+      "slug": "gross-profit",
+      "category": "Accounting",
+      "aka": [
+        "GP",
+        "Gross margin",
+        "Job profit"
+      ],
+      "definition": "Contract revenue minus direct job costs; for a contractor, the margin a job contributes before company overhead.",
+      "url": "https://os.construction/resources/glossary/gross-profit"
+    },
+    {
+      "term": "Gross-to-net",
+      "slug": "gross-to-net",
+      "category": "Accounting",
+      "aka": [
+        "Gross to net pay",
+        "Net pay calculation",
+        "Payroll calculation"
+      ],
+      "definition": "The payroll calculation that starts with gross earnings and subtracts pre-tax deductions, taxes and post-tax deductions to reach net pay.",
+      "url": "https://os.construction/resources/glossary/gross-to-net"
+    },
+    {
+      "term": "Group & Sort",
+      "slug": "group-and-sort",
+      "category": "Project management",
+      "aka": [
+        "Group and sort",
+        "Grouping bands",
+        "Organize"
+      ],
+      "definition": "A schedule view setting that bands activities by WBS, activity code or any field, up to several levels, with totals per band and a sort order within each band.",
+      "url": "https://os.construction/resources/glossary/group-and-sort"
+    },
+    {
+      "term": "Guaranteed Maximum Price (GMP)",
+      "slug": "gmp",
+      "category": "Contracts",
+      "aka": [
+        "GMP",
+        "Guaranteed max price",
+        "GMP contract",
+        "Cost-plus with GMP",
+        "Cost of the work plus a fee with a GMP",
+        "Not-to-exceed",
+        "NTE",
+        "Target cost"
+      ],
+      "definition": "A cost-plus contract with a ceiling: the owner pays actual cost plus fee up to a cap, and the contractor absorbs overruns.",
+      "url": "https://os.construction/resources/glossary/gmp"
+    },
+    {
+      "term": "Human-in-the-Loop",
+      "slug": "human-in-the-loop",
+      "category": "Technology",
+      "aka": [
+        "HITL",
+        "Human approval",
+        "Review step"
+      ],
+      "definition": "A design where automated or AI systems propose actions, and a person reviews and approves them before they take effect.",
+      "url": "https://os.construction/resources/glossary/human-in-the-loop"
+    },
+    {
+      "term": "Indemnity Agreement",
+      "slug": "indemnity-agreement",
+      "category": "Contracts",
+      "aka": [
+        "General indemnity agreement",
+        "GIA",
+        "Indemnification clause",
+        "Hold harmless",
+        "Counter-indemnity (UK)"
+      ],
+      "definition": "A promise by one party to cover another's losses. In surety, the general indemnity agreement makes the contractor and its owners repay the surety for any bond loss.",
+      "url": "https://os.construction/resources/glossary/indemnity-agreement"
+    },
+    {
+      "term": "Inspection Checklist",
+      "slug": "inspection-checklist",
+      "category": "Field",
+      "aka": [
+        "QA/QC checklist",
+        "Quality inspection",
+        "Pre-pour checklist"
+      ],
+      "definition": "A list of items checked before work is covered or accepted, answered pass, fail or not applicable, so quality checks are the same every time.",
+      "url": "https://os.construction/resources/glossary/inspection-checklist"
+    },
+    {
+      "term": "Integrated Project Delivery (IPD)",
+      "slug": "ipd",
+      "category": "Contracts",
+      "aka": [
+        "IPD",
+        "Multi-party agreement",
+        "Alliance contracting"
+      ],
+      "definition": "A delivery method where owner, designer and builder sign one multi-party agreement and share project risk and reward.",
+      "url": "https://os.construction/resources/glossary/ipd"
+    },
+    {
+      "term": "Intercompany transaction",
+      "slug": "intercompany-transaction",
+      "category": "Accounting",
+      "aka": [
+        "Intercompany",
+        "IC transaction",
+        "Due to / due from",
+        "Related-party transaction"
+      ],
+      "definition": "A transaction between two legal entities in the same group, such as an equipment company billing an operating company, recorded in both entities' books with due-to and due-from balances.",
+      "url": "https://os.construction/resources/glossary/intercompany-transaction"
+    },
+    {
+      "term": "IRC §460",
+      "slug": "irc-section-460",
+      "category": "Accounting",
+      "aka": [
+        "IRC Section 460",
+        "Section 460",
+        "Sec. 460",
+        "26 USC 460",
+        "Long-term contract method",
+        "Small contractor exception",
+        "Small contractor exemption",
+        "Section 460(e)",
+        "Percentage of completion tax method"
+      ],
+      "definition": "The Internal Revenue Code section that sets tax accounting methods for long-term contracts, requiring percentage of completion except for qualifying small contractors and home or residential construction.",
+      "url": "https://os.construction/resources/glossary/irc-section-460"
+    },
+    {
+      "term": "Job costing",
+      "slug": "job-costing",
+      "category": "Accounting",
+      "aka": [
+        "Job cost accounting",
+        "Project costing"
+      ],
+      "definition": "Tracking every dollar of labor, material, equipment and subcontract cost against the specific job and cost code it belongs to.",
+      "url": "https://os.construction/resources/glossary/job-costing"
+    },
+    {
+      "term": "Joint Check",
+      "slug": "joint-check",
+      "category": "Billing",
+      "aka": [
+        "Two-party check",
+        "Joint check agreement",
+        "Joint payment"
+      ],
+      "definition": "A check made payable to two parties, typically a subcontractor and its supplier, so the supplier gets paid and lien risk is reduced.",
+      "url": "https://os.construction/resources/glossary/joint-check"
+    },
+    {
+      "term": "Joint venture accounting",
+      "slug": "joint-venture-accounting",
+      "category": "Accounting",
+      "aka": [
+        "JV accounting",
+        "Proportionate consolidation",
+        "Equity method",
+        "Joint arrangement accounting"
+      ],
+      "definition": "How a contractor reports its share of a construction joint venture, typically by proportionate consolidation or the equity method.",
+      "url": "https://os.construction/resources/glossary/joint-venture-accounting"
+    },
+    {
+      "term": "Journal entry",
+      "slug": "journal-entry",
+      "category": "Accounting",
+      "aka": [
+        "JE",
+        "Journal voucher",
+        "GJ entry",
+        "Journal (UK)"
+      ],
+      "definition": "A dated, balanced record of a transaction, listing the accounts debited and credited, which posts to the general ledger.",
+      "url": "https://os.construction/resources/glossary/journal-entry"
+    },
+    {
+      "term": "Labor burden",
+      "slug": "labor-burden",
+      "category": "Accounting",
+      "aka": [
+        "Burden",
+        "Payroll burden",
+        "Labor load",
+        "Labour burden",
+        "On-costs"
+      ],
+      "definition": "The cost of employing a worker beyond base wage: payroll taxes, workers' comp, insurance and benefits, as a percent or per-hour add-on.",
+      "url": "https://os.construction/resources/glossary/labor-burden"
+    },
+    {
+      "term": "Layout (Schedule View)",
+      "slug": "schedule-layout",
+      "category": "Project management",
+      "aka": [
+        "Schedule layout",
+        "Saved view",
+        "Classic Schedule Layout"
+      ],
+      "definition": "A saved arrangement of a schedule view: its columns, filters, grouping, sort, Gantt settings and panes, reusable by one person, a project team or the whole company.",
+      "url": "https://os.construction/resources/glossary/schedule-layout"
+    },
+    {
+      "term": "Lead Conversion Rate",
+      "slug": "lead-conversion-rate",
+      "category": "Analytics",
+      "aka": [
+        "Inquiry conversion",
+        "Lead-to-opportunity rate"
+      ],
+      "definition": "The share of incoming inquiries that become real pursuits: inquiries converted to an opportunity divided by inquiries received.",
+      "url": "https://os.construction/resources/glossary/lead-conversion-rate"
+    },
+    {
+      "term": "Lessons Learned",
+      "slug": "lessons-learned",
+      "category": "Project management",
+      "aka": [
+        "Lessons learnt",
+        "Historical durations",
+        "Actual vs planned durations"
+      ],
+      "definition": "What completed work shows about how long similar work really takes, recorded so the next plan starts from evidence rather than habit.",
+      "url": "https://os.construction/resources/glossary/lessons-learned"
+    },
+    {
+      "term": "Lien Waiver",
+      "slug": "lien-waiver",
+      "category": "Billing",
+      "aka": [
+        "Lien release",
+        "Waiver of lien",
+        "Lien waiver form",
+        "Lien release form",
+        "Release of lien",
+        "Waiver and release"
+      ],
+      "definition": "A document in which a contractor, sub or supplier gives up its right to file a mechanics lien for a stated amount or period, usually in exchange for payment.",
+      "url": "https://os.construction/resources/glossary/lien-waiver"
+    },
+    {
+      "term": "Limited Notice to Proceed (LNTP)",
+      "slug": "limited-notice-to-proceed",
+      "category": "Contracts",
+      "aka": [
+        "LNTP",
+        "Limited NTP",
+        "Partial notice to proceed",
+        "Early works authorization"
+      ],
+      "definition": "An owner's written authorization for a contractor to start only named early work, often up to a dollar cap, before the full notice to proceed.",
+      "url": "https://os.construction/resources/glossary/limited-notice-to-proceed"
+    },
+    {
+      "term": "Line of Balance",
+      "slug": "line-of-balance",
+      "category": "Project management",
+      "aka": [
+        "LOB",
+        "Flowline",
+        "Flowline schedule",
+        "Location-based scheduling"
+      ],
+      "definition": "A location-based schedule chart that plots locations against time, with one sloped line per trade, so you can see each crew moving through the building and where two trades collide.",
+      "url": "https://os.construction/resources/glossary/line-of-balance"
+    },
+    {
+      "term": "Liquidated Damages (LDs)",
+      "slug": "liquidated-damages",
+      "category": "Contracts",
+      "aka": [
+        "LDs",
+        "LD",
+        "Liquidated damages clause",
+        "Delay damages",
+        "LDs per day",
+        "Late completion damages"
+      ],
+      "definition": "A fixed amount per day, set in the contract, that the contractor owes the owner for finishing late.",
+      "url": "https://os.construction/resources/glossary/liquidated-damages"
+    },
+    {
+      "term": "Longest Path",
+      "slug": "longest-path",
+      "category": "Project management",
+      "aka": [
+        "Driving path",
+        "Longest path to completion"
+      ],
+      "definition": "The chain of driving relationships from the data date to the project finish; it can differ from the set of activities with zero total float.",
+      "url": "https://os.construction/resources/glossary/longest-path"
+    },
+    {
+      "term": "Look-Ahead Schedule",
+      "slug": "look-ahead-schedule",
+      "category": "Project management",
+      "aka": [
+        "Three-week look-ahead",
+        "Short-interval schedule",
+        "Look-ahead",
+        "Short-term programme"
+      ],
+      "definition": "A short-range schedule, usually two to six weeks, that breaks the master schedule into the specific tasks crews will perform next.",
+      "url": "https://os.construction/resources/glossary/look-ahead-schedule"
+    },
+    {
+      "term": "Loss provision",
+      "slug": "loss-provision",
+      "category": "Accounting",
+      "aka": [
+        "Provision for anticipated losses",
+        "Accrued loss on contracts",
+        "Loss contract",
+        "Onerous contract provision"
+      ],
+      "definition": "On a contract expected to lose money, the immediate recognition of the full anticipated loss, not just the share of it incurred so far.",
+      "url": "https://os.construction/resources/glossary/loss-provision"
+    },
+    {
+      "term": "Lump Sum Contract",
+      "slug": "lump-sum",
+      "category": "Contracts",
+      "aka": [
+        "Stipulated sum",
+        "Fixed price",
+        "Hard bid",
+        "Stipulated price",
+        "Firm-fixed-price"
+      ],
+      "definition": "A contract where the contractor agrees to deliver a defined scope for one fixed price, keeping savings and absorbing overruns.",
+      "url": "https://os.construction/resources/glossary/lump-sum"
+    },
+    {
+      "term": "MACRS",
+      "slug": "macrs",
+      "category": "Accounting",
+      "aka": [
+        "Modified Accelerated Cost Recovery System",
+        "Tax depreciation"
+      ],
+      "definition": "The Modified Accelerated Cost Recovery System, the US tax depreciation method that assigns assets to recovery periods and depreciates them on IRS percentage tables.",
+      "url": "https://os.construction/resources/glossary/macrs"
+    },
+    {
+      "term": "Maintenance Bond",
+      "slug": "maintenance-bond",
+      "category": "Contracts",
+      "aka": [
+        "Warranty bond",
+        "Guarantee bond",
+        "Maintenance and guarantee bond",
+        "Defects liability bond"
+      ],
+      "definition": "A surety bond that guarantees the contractor will correct defects in materials and workmanship that appear during a set period after the work is completed.",
+      "url": "https://os.construction/resources/glossary/maintenance-bond"
+    },
+    {
+      "term": "Margin fade",
+      "slug": "margin-fade",
+      "category": "Analytics",
+      "aka": [
+        "Profit fade",
+        "Fade",
+        "Gross profit fade"
+      ],
+      "definition": "A decline in a job's projected gross profit margin over time, from bid to forecast to final.",
+      "url": "https://os.construction/resources/glossary/margin-fade"
+    },
+    {
+      "term": "Mechanics Lien",
+      "slug": "mechanics-lien",
+      "category": "Billing",
+      "aka": [
+        "Mechanic's lien",
+        "Mechanics' lien",
+        "Construction lien",
+        "Materialman's lien",
+        "Contractor's lien",
+        "Claim of lien",
+        "Lien",
+        "Builders' lien",
+        "Construction lien claim"
+      ],
+      "definition": "A legal claim against a property filed by an unpaid contractor, subcontractor or supplier who improved it.",
+      "url": "https://os.construction/resources/glossary/mechanics-lien"
+    },
+    {
+      "term": "Meeting Minutes",
+      "slug": "meeting-minutes",
+      "category": "Project management",
+      "aka": [
+        "OAC minutes",
+        "Meeting notes",
+        "Coordination meeting minutes",
+        "Site meeting minutes",
+        "Progress meeting minutes"
+      ],
+      "definition": "The written record of a project meeting: who attended, what was decided on each topic, who owns each open item and by when.",
+      "url": "https://os.construction/resources/glossary/meeting-minutes"
+    },
+    {
+      "term": "Mobilization",
+      "slug": "mobilization",
+      "category": "Billing",
+      "aka": [
+        "Mobilisation",
+        "Mob",
+        "Mobilization and demobilization",
+        "Mob/demob",
+        "Site setup"
+      ],
+      "definition": "The work and cost of getting people, equipment, temporary facilities and permits in place on site so construction can start, often billed as its own line on the schedule of values.",
+      "url": "https://os.construction/resources/glossary/mobilization"
+    },
+    {
+      "term": "Model Context Protocol (MCP)",
+      "slug": "model-context-protocol",
+      "category": "Technology",
+      "aka": [
+        "MCP",
+        "MCP server",
+        "MCP connector"
+      ],
+      "definition": "An open protocol that lets an AI application discover and call tools and read data from other systems through a standard connector.",
+      "url": "https://os.construction/resources/glossary/model-context-protocol"
+    },
+    {
+      "term": "Monte Carlo P80",
+      "slug": "monte-carlo-p80",
+      "category": "Project management",
+      "aka": [
+        "P80 finish",
+        "Schedule risk analysis",
+        "Monte Carlo schedule simulation",
+        "P50",
+        "Criticality index"
+      ],
+      "definition": "The finish date that 80% of simulated schedule outcomes meet or beat in a Monte Carlo schedule risk analysis.",
+      "url": "https://os.construction/resources/glossary/monte-carlo-p80"
+    },
+    {
+      "term": "Month-end close",
+      "slug": "month-end-close",
+      "category": "Accounting",
+      "aka": [
+        "Period close",
+        "Closing the books",
+        "Financial close"
+      ],
+      "definition": "The process of finishing a period's accounting: reconciling, accruing, reviewing and locking the month so its numbers stop changing.",
+      "url": "https://os.construction/resources/glossary/month-end-close"
+    },
+    {
+      "term": "No-Damages-for-Delay Clause",
+      "slug": "no-damages-for-delay",
+      "category": "Contracts",
+      "aka": [
+        "NDFD clause",
+        "No damages for delay",
+        "Time-only remedy"
+      ],
+      "definition": "A contract clause that limits a contractor's remedy for owner-caused delay to a time extension, with no extra money.",
+      "url": "https://os.construction/resources/glossary/no-damages-for-delay"
+    },
+    {
+      "term": "Notice of Commencement (NOC)",
+      "slug": "notice-of-commencement",
+      "category": "Contracts",
+      "aka": [
+        "NOC",
+        "Notice of commencement of work",
+        "Recorded notice of commencement"
+      ],
+      "definition": "A recorded public notice that identifies a private construction project, its owner, contractor and lender, and anchors lien deadlines and priority in states that use it.",
+      "url": "https://os.construction/resources/glossary/notice-of-commencement"
+    },
+    {
+      "term": "Notice of Completion",
+      "slug": "notice-of-completion",
+      "category": "Contracts",
+      "aka": [
+        "NOC",
+        "Notice of completion construction",
+        "Notice of cessation",
+        "Affidavit of completion",
+        "Notice of completion California",
+        "Recorded notice of completion"
+      ],
+      "definition": "A recorded notice that a private project is complete, which in many states shortens the deadline for contractors, subs and suppliers to record mechanics liens.",
+      "url": "https://os.construction/resources/glossary/notice-of-completion"
+    },
+    {
+      "term": "Notice of Nonpayment",
+      "slug": "notice-of-nonpayment",
+      "category": "Contracts",
+      "aka": [
+        "Notice of non-payment",
+        "Notice of nonpayment (bond claim)",
+        "Notice of claim for unpaid labor or materials",
+        "Nonpayment notice"
+      ],
+      "definition": "A written notice an unpaid subcontractor or supplier sends to preserve a payment bond claim or warn the owner and GC that it hasn't been paid; deadlines are set by state law.",
+      "url": "https://os.construction/resources/glossary/notice-of-nonpayment"
+    },
+    {
+      "term": "Notice to Proceed (NTP)",
+      "slug": "notice-to-proceed",
+      "category": "Contracts",
+      "aka": [
+        "NTP",
+        "Proceed order",
+        "Notice to commence",
+        "NTP date"
+      ],
+      "definition": "NTP stands for notice to proceed: the owner's written authorization for the contractor to start work. The NTP date usually starts contract time, the clock that runs to substantial completion.",
+      "url": "https://os.construction/resources/glossary/notice-to-proceed"
+    },
+    {
+      "term": "O&M Manuals",
+      "slug": "om-manuals",
+      "category": "Project management",
+      "aka": [
+        "Operation and maintenance manuals",
+        "Operations and maintenance manuals",
+        "O&M manual",
+        "O&Ms",
+        "O&M documentation",
+        "OM documentation",
+        "O&M data",
+        "Operation and maintenance data",
+        "Closeout manuals",
+        "Turnover documents",
+        "Turnover package"
+      ],
+      "definition": "Operation and maintenance manuals: the closeout documents that tell the owner how to run, maintain and repair the building's equipment and systems.",
+      "url": "https://os.construction/resources/glossary/om-manuals"
+    },
+    {
+      "term": "OCR (Optical Character Recognition)",
+      "slug": "ocr",
+      "category": "Technology",
+      "aka": [
+        "OCR",
+        "Document capture",
+        "Intelligent document processing"
+      ],
+      "definition": "Technology that reads text from scanned documents, PDFs and photos and turns it into data software can use.",
+      "url": "https://os.construction/resources/glossary/ocr"
+    },
+    {
+      "term": "Open-Ended Activity",
+      "slug": "open-ended-activity",
+      "category": "Project management",
+      "aka": [
+        "Open end",
+        "Dangling activity",
+        "Missing logic"
+      ],
+      "definition": "An activity missing a predecessor or a successor, so the schedule logic leaves its start or finish free.",
+      "url": "https://os.construction/resources/glossary/open-ended-activity"
+    },
+    {
+      "term": "Out-of-Sequence Progress",
+      "slug": "out-of-sequence-progress",
+      "category": "Project management",
+      "aka": [
+        "OOS progress",
+        "Out of sequence work",
+        "Out-of-sequence activities",
+        "Out-of-sequence logic"
+      ],
+      "definition": "Recorded work that started or progressed before the schedule relationships would normally allow it.",
+      "url": "https://os.construction/resources/glossary/out-of-sequence-progress"
+    },
+    {
+      "term": "Over billing",
+      "slug": "over-billing",
+      "category": "Billing",
+      "aka": [
+        "Overbilling",
+        "Billings in excess of costs and estimated earnings",
+        "BIEC"
+      ],
+      "definition": "When billings to date exceed revenue earned to date on a job; recorded as a liability called billings in excess of costs and estimated earnings.",
+      "url": "https://os.construction/resources/glossary/over-billing"
+    },
+    {
+      "term": "Overhead",
+      "slug": "overhead",
+      "category": "Accounting",
+      "aka": [
+        "G&A",
+        "General and administrative",
+        "Home office overhead",
+        "Indirect costs",
+        "Head office overheads"
+      ],
+      "definition": "Company-level costs not tied to any one job, such as office rent, executives, accounting and IT, paid for out of jobs' gross profit.",
+      "url": "https://os.construction/resources/glossary/overhead"
+    },
+    {
+      "term": "Overhead allocation",
+      "slug": "overhead-allocation",
+      "category": "Accounting",
+      "aka": [
+        "Indirect cost allocation",
+        "Overhead applied",
+        "Overhead absorption",
+        "Overhead recovery",
+        "Burden allocation",
+        "Applied overhead"
+      ],
+      "definition": "Spreading indirect costs, such as shop, yard or equipment overhead, to jobs on a base like labor hours, labor cost or direct cost.",
+      "url": "https://os.construction/resources/glossary/overhead-allocation"
+    },
+    {
+      "term": "Pacing",
+      "slug": "pacing-delay",
+      "category": "Project management",
+      "aka": [
+        "Pacing delay",
+        "Paced delay",
+        "Pacing defence"
+      ],
+      "definition": "A deliberate slowing of non-critical work in response to a delay on another path, so it isn't counted as concurrent delay.",
+      "url": "https://os.construction/resources/glossary/pacing-delay"
+    },
+    {
+      "term": "Pay Application (Pay App)",
+      "slug": "pay-application",
+      "category": "Billing",
+      "aka": [
+        "Pay app",
+        "Progress billing",
+        "Payment application",
+        "Draw request",
+        "AIA G702/G703",
+        "Application for payment",
+        "Interim valuation",
+        "Interim payment application",
+        "Progress draw"
+      ],
+      "definition": "A contractor's periodic, itemized request for payment based on work completed and materials stored against the schedule of values.",
+      "url": "https://os.construction/resources/glossary/pay-application"
+    },
+    {
+      "term": "Pay-When-Paid",
+      "slug": "pay-when-paid",
+      "category": "Contracts",
+      "aka": [
+        "Pay when paid",
+        "Pay-if-paid",
+        "Contingent payment clause"
+      ],
+      "definition": "A subcontract clause that sets the timing of sub payment to follow the GC's receipt of payment from the owner.",
+      "url": "https://os.construction/resources/glossary/pay-when-paid"
+    },
+    {
+      "term": "Payment Bond",
+      "slug": "payment-bond",
+      "category": "Contracts",
+      "aka": [
+        "Labor and material bond",
+        "L&M bond",
+        "Labor and material payment bond",
+        "Labour and material payment bond"
+      ],
+      "definition": "A surety bond that guarantees the contractor will pay its subcontractors, laborers and suppliers on the project.",
+      "url": "https://os.construction/resources/glossary/payment-bond"
+    },
+    {
+      "term": "Payment run",
+      "slug": "payment-run",
+      "category": "Accounting",
+      "aka": [
+        "Check run",
+        "Pay run (AP)",
+        "Payment batch",
+        "Payment proposal"
+      ],
+      "definition": "A batch process that selects approved bills due for payment, applies holds, gets release approval, and produces checks or electronic payments.",
+      "url": "https://os.construction/resources/glossary/payment-run"
+    },
+    {
+      "term": "Peak Cash Need",
+      "slug": "peak-cash-need",
+      "category": "Billing",
+      "aka": [
+        "Peak cash exposure",
+        "Maximum cash exposure",
+        "Peak funding requirement",
+        "Peak negative cash",
+        "Cash low point",
+        "Maximum cash requirement"
+      ],
+      "definition": "The deepest point a job's cumulative cash goes negative: the most of your own cash or credit line the job ties up at one time.",
+      "url": "https://os.construction/resources/glossary/peak-cash-need"
+    },
+    {
+      "term": "Percent complete (cost-to-cost)",
+      "slug": "percent-complete",
+      "category": "Analytics",
+      "aka": [
+        "Percentage of completion",
+        "POC",
+        "Cost-to-cost method"
+      ],
+      "definition": "A job's progress measured as cost incurred to date divided by total estimated cost; the most common basis for recognizing contract revenue.",
+      "url": "https://os.construction/resources/glossary/percent-complete"
+    },
+    {
+      "term": "Percent Plan Complete (PPC)",
+      "slug": "percent-plan-complete",
+      "category": "Project management",
+      "aka": [
+        "PPC",
+        "Plan reliability",
+        "Reasons for variance",
+        "Last Planner System"
+      ],
+      "definition": "The share of a week's commitments that were finished as promised, used in the Last Planner System to measure how reliable short-term planning is.",
+      "url": "https://os.construction/resources/glossary/percent-plan-complete"
+    },
+    {
+      "term": "Performance Bond",
+      "slug": "performance-bond",
+      "category": "Contracts",
+      "aka": [
+        "Performance guarantee",
+        "Completion bond",
+        "Contract performance bond",
+        "Performance security"
+      ],
+      "definition": "A surety bond that guarantees the contractor will complete the work according to the contract, or the surety will step in.",
+      "url": "https://os.construction/resources/glossary/performance-bond"
+    },
+    {
+      "term": "Performance Factor",
+      "slug": "performance-factor",
+      "category": "Project management",
+      "aka": [
+        "PF",
+        "ETC performance factor",
+        "Estimate to complete technique"
+      ],
+      "definition": "A multiplier applied to the budget of remaining work to estimate what it will actually cost: 1, a custom value, 1/CPI or 1/(CPI × SPI).",
+      "url": "https://os.construction/resources/glossary/performance-factor"
+    },
+    {
+      "term": "Pipeline Value",
+      "slug": "pipeline-value",
+      "category": "Analytics",
+      "aka": [
+        "Pipeline value",
+        "Sales pipeline value",
+        "Sales pipeline",
+        "Open pipeline",
+        "Pursuit pipeline",
+        "Bid pipeline",
+        "Total pipeline value",
+        "Unweighted pipeline"
+      ],
+      "definition": "The total estimated value of every open pursuit: work you're chasing that hasn't been won or lost yet.",
+      "url": "https://os.construction/resources/glossary/pipeline-value"
+    },
+    {
+      "term": "Positive pay",
+      "slug": "positive-pay",
+      "category": "Accounting",
+      "aka": [
+        "Positive pay file",
+        "Check positive pay",
+        "Payee positive pay",
+        "Check issue file"
+      ],
+      "definition": "A fraud control in which you send your bank a list of issued checks, and the bank pays only checks that match it.",
+      "url": "https://os.construction/resources/glossary/positive-pay"
+    },
+    {
+      "term": "Potential Change Order (PCO)",
+      "slug": "potential-change-order",
+      "category": "Project management",
+      "aka": [
+        "PCO",
+        "Change order request",
+        "COR",
+        "Proposed change order",
+        "Change proposal",
+        "Request for equitable adjustment"
+      ],
+      "definition": "A priced proposal for a change, submitted to the owner for approval before it becomes an executed change order.",
+      "url": "https://os.construction/resources/glossary/potential-change-order"
+    },
+    {
+      "term": "Preconstruction",
+      "slug": "preconstruction",
+      "category": "Project management",
+      "aka": [
+        "Pre-construction",
+        "Precon",
+        "Preconstruction services",
+        "Preconstruction phase"
+      ],
+      "definition": "The planning phase before construction starts, when the builder estimates, prices, sequences and buys out the work so the project can be built for the budget and schedule the owner expects.",
+      "url": "https://os.construction/resources/glossary/preconstruction"
+    },
+    {
+      "term": "Preliminary Notice",
+      "slug": "preliminary-notice",
+      "category": "Billing",
+      "aka": [
+        "Prelim",
+        "Notice to owner",
+        "Notice of furnishing",
+        "20-day notice"
+      ],
+      "definition": "A notice a sub or supplier sends early in a job to preserve its lien rights, telling the owner and GC it is furnishing labor or materials.",
+      "url": "https://os.construction/resources/glossary/preliminary-notice"
+    },
+    {
+      "term": "Prequalification",
+      "slug": "prequalification",
+      "category": "Project management",
+      "aka": [
+        "Prequal",
+        "Subcontractor prequalification",
+        "Bidder qualification",
+        "Pre-qualification questionnaire",
+        "PQQ",
+        "Contractor qualification statement"
+      ],
+      "definition": "Screening contractors or subcontractors on safety, finances, experience and capacity before they're allowed to bid.",
+      "url": "https://os.construction/resources/glossary/prequalification"
+    },
+    {
+      "term": "Prevailing wage",
+      "slug": "prevailing-wage",
+      "category": "Accounting",
+      "aka": [
+        "Prevailing wage rate",
+        "Wage determination",
+        "Prevailing wage law",
+        "Davis-Bacon wage",
+        "Little Davis-Bacon"
+      ],
+      "definition": "The minimum hourly wage and fringe benefits that must be paid to each labor classification on covered public construction projects.",
+      "url": "https://os.construction/resources/glossary/prevailing-wage"
+    },
+    {
+      "term": "Program (Schedule)",
+      "slug": "program-schedule",
+      "category": "Project management",
+      "aka": [
+        "Programme",
+        "Program schedule",
+        "Inter-project link",
+        "External relationship",
+        "Portfolio schedule"
+      ],
+      "definition": "A group of related projects whose schedules are linked and managed together, so a delay on one project can be traced into the others.",
+      "url": "https://os.construction/resources/glossary/program-schedule"
+    },
+    {
+      "term": "Progress Line",
+      "slug": "progress-line",
+      "category": "Project management",
+      "aka": [
+        "Jagged line",
+        "Status line",
+        "Lag line"
+      ],
+      "definition": "A line drawn down a Gantt chart through the data date that bends out to each activity's progress point, showing at a glance which work is ahead of plan and which is behind.",
+      "url": "https://os.construction/resources/glossary/progress-line"
+    },
+    {
+      "term": "Progress Override",
+      "slug": "progress-override",
+      "category": "Project management",
+      "aka": [
+        "Override logic"
+      ],
+      "definition": "A progress setting that releases the logic into an out-of-sequence activity, so its remaining work continues from the data date.",
+      "url": "https://os.construction/resources/glossary/progress-override"
+    },
+    {
+      "term": "Progress Spotlight",
+      "slug": "progress-spotlight",
+      "category": "Project management",
+      "aka": [
+        "Spotlight",
+        "Status window highlight"
+      ],
+      "definition": "A P6 view feature that highlights the activities that should have progressed between the current data date and a new one, as a guide for statusing.",
+      "url": "https://os.construction/resources/glossary/progress-spotlight"
+    },
+    {
+      "term": "Prospective Time Impact Analysis",
+      "slug": "prospective-time-impact-analysis",
+      "category": "Project management",
+      "aka": [
+        "Prospective TIA",
+        "AACE RP 52R-06",
+        "Fragnet analysis"
+      ],
+      "definition": "A forward-looking time impact analysis, done near the time of a delay event, that inserts an agreed fragnet into the current schedule update to estimate its effect on completion.",
+      "url": "https://os.construction/resources/glossary/prospective-time-impact-analysis"
+    },
+    {
+      "term": "Punch List",
+      "slug": "punch-list",
+      "category": "Field",
+      "aka": [
+        "Punchlist",
+        "Punch out list",
+        "Snag list",
+        "Snagging list",
+        "Snagging",
+        "Deficiency list"
+      ],
+      "definition": "The list of incomplete or defective items that must be fixed before the owner accepts the work and final payment is released.",
+      "url": "https://os.construction/resources/glossary/punch-list"
+    },
+    {
+      "term": "Purchase order",
+      "slug": "purchase-order",
+      "category": "Accounting",
+      "aka": [
+        "PO"
+      ],
+      "definition": "A document issued to a supplier that authorizes a purchase of materials, equipment or services at agreed quantities and prices.",
+      "url": "https://os.construction/resources/glossary/purchase-order"
+    },
+    {
+      "term": "Purchase Requisition",
+      "slug": "purchase-requisition",
+      "category": "Accounting",
+      "aka": [
+        "Purchase request",
+        "Requisition",
+        "PR",
+        "Material requisition"
+      ],
+      "definition": "An internal request to buy something, with what is needed, why, the cost code and an estimate, approved before a purchase order is issued.",
+      "url": "https://os.construction/resources/glossary/purchase-requisition"
+    },
+    {
+      "term": "Quote Hit Rate",
+      "slug": "quote-hit-rate",
+      "category": "Analytics",
+      "aka": [
+        "Vendor hit rate",
+        "RFQ win rate",
+        "Bid hit rate"
+      ],
+      "definition": "Of the quotes a vendor submits, the share that win: quotes awarded divided by quotes received.",
+      "url": "https://os.construction/resources/glossary/quote-hit-rate"
+    },
+    {
+      "term": "Regular rate of pay",
+      "slug": "regular-rate-of-pay",
+      "category": "Accounting",
+      "aka": [
+        "Regular rate",
+        "FLSA regular rate",
+        "Weighted-average overtime"
+      ],
+      "definition": "Under the FLSA, the hourly rate used to calculate overtime, which includes most compensation for the workweek, not just the base rate.",
+      "url": "https://os.construction/resources/glossary/regular-rate-of-pay"
+    },
+    {
+      "term": "Request for Information (RFI)",
+      "slug": "rfi",
+      "category": "Project management",
+      "aka": [
+        "RFI",
+        "Request for information",
+        "Request for information construction",
+        "RFI log",
+        "Technical query",
+        "TQ"
+      ],
+      "definition": "A formal written question from the contractor to the design team asking them to clarify, fill a gap in, or resolve a conflict in the contract documents.",
+      "url": "https://os.construction/resources/glossary/rfi"
+    },
+    {
+      "term": "Resource Usage Profile",
+      "slug": "resource-usage-profile",
+      "category": "Project management",
+      "aka": [
+        "Resource histogram",
+        "Resource usage spreadsheet",
+        "Resource loading profile"
+      ],
+      "definition": "A time-phased chart of a resource's planned and remaining units or cost per day, week or month, often with cumulative curves and the resource's limit, used to spot over-allocation.",
+      "url": "https://os.construction/resources/glossary/resource-usage-profile"
+    },
+    {
+      "term": "Retainage",
+      "slug": "retainage",
+      "category": "Billing",
+      "aka": [
+        "Retention",
+        "Retention money",
+        "Holdback",
+        "Retainage withheld"
+      ],
+      "definition": "A percentage of each progress payment that the owner (or GC) holds back until the work is substantially or finally complete.",
+      "url": "https://os.construction/resources/glossary/retainage"
+    },
+    {
+      "term": "Retainage payable",
+      "slug": "retainage-payable",
+      "category": "Accounting",
+      "aka": [
+        "Retention payable",
+        "Subcontractor retainage",
+        "Holdback payable",
+        "Retentions payable",
+        "Accounts payable retainage"
+      ],
+      "definition": "Retainage you have withheld from subcontractors' pay apps, owed to them once release conditions are met.",
+      "url": "https://os.construction/resources/glossary/retainage-payable"
+    },
+    {
+      "term": "Retainage receivable",
+      "slug": "retainage-receivable",
+      "category": "Accounting",
+      "aka": [
+        "Retention receivable",
+        "Contract retainage receivable",
+        "Holdback receivable",
+        "Retentions receivable",
+        "Accounts receivable retainage"
+      ],
+      "definition": "Retainage the owner has withheld from your pay applications: billed and earned, but not collectible until release.",
+      "url": "https://os.construction/resources/glossary/retainage-receivable"
+    },
+    {
+      "term": "Retainage Release",
+      "slug": "retainage-release",
+      "category": "Billing",
+      "aka": [
+        "Retention release",
+        "Release of retainage",
+        "Retainage billing",
+        "Holdback release"
+      ],
+      "definition": "Billing and paying out the retainage held on a contract, usually at substantial or final completion, once the contractual conditions are met.",
+      "url": "https://os.construction/resources/glossary/retainage-release"
+    },
+    {
+      "term": "Retained earnings",
+      "slug": "retained-earnings",
+      "category": "Accounting",
+      "aka": [
+        "RE",
+        "Accumulated earnings",
+        "Retained profits",
+        "Profit and loss reserve"
+      ],
+      "definition": "The cumulative profits a company has kept rather than distributed, increased each year by the closing entry that moves net income into equity.",
+      "url": "https://os.construction/resources/glossary/retained-earnings"
+    },
+    {
+      "term": "Retained Logic",
+      "slug": "retained-logic",
+      "category": "Project management",
+      "aka": [
+        "Retained logic scheduling",
+        "Out-of-sequence logic"
+      ],
+      "definition": "A progress setting where an out-of-sequence activity's remaining work still waits for its unfinished predecessors.",
+      "url": "https://os.construction/resources/glossary/retained-logic"
+    },
+    {
+      "term": "Revenue Recognition (ASC 606)",
+      "slug": "revenue-recognition",
+      "category": "Accounting",
+      "aka": [
+        "ASC 606",
+        "Revenue from contracts with customers",
+        "Over-time revenue recognition",
+        "Percentage of completion"
+      ],
+      "definition": "The accounting rules for when and how much revenue to record. Under ASC 606, most construction contracts recognize revenue over time as work progresses.",
+      "url": "https://os.construction/resources/glossary/revenue-recognition"
+    },
+    {
+      "term": "Reversing entry",
+      "slug": "reversing-entry",
+      "category": "Accounting",
+      "aka": [
+        "Reversal",
+        "Auto-reversing entry",
+        "Reversing journal entry"
+      ],
+      "definition": "A journal entry that exactly mirrors an earlier one, swapping debits and credits, to cancel it or to undo an accrual in the next period.",
+      "url": "https://os.construction/resources/glossary/reversing-entry"
+    },
+    {
+      "term": "RFP vs. RFQ",
+      "slug": "rfp-vs-rfq",
+      "category": "Contracts",
+      "aka": [
+        "Request for proposal",
+        "Request for qualifications",
+        "Request for quotation",
+        "Invitation to tender",
+        "ITT",
+        "Statement of qualifications"
+      ],
+      "definition": "An RFQ asks contractors to submit qualifications so the owner can shortlist; an RFP asks for a proposal with approach and often price. In trade buying, RFQ can also mean request for quotation.",
+      "url": "https://os.construction/resources/glossary/rfp-vs-rfq"
+    },
+    {
+      "term": "Risk Register",
+      "slug": "risk-register",
+      "category": "Project management",
+      "aka": [
+        "Risk log",
+        "Risk events",
+        "Project risk register",
+        "Construction risk register",
+        "Early warning register",
+        "Risk and opportunity register"
+      ],
+      "definition": "A list of identified project risk events, each with an owner, probability, impact and mitigation, that can feed a quantitative schedule risk analysis.",
+      "url": "https://os.construction/resources/glossary/risk-register"
+    },
+    {
+      "term": "Row-Level Security",
+      "slug": "row-level-security",
+      "category": "Technology",
+      "aka": [
+        "Row-level permissions",
+        "Row filtering",
+        "RLS"
+      ],
+      "definition": "Filtering data row by row so each person sees only the records they're allowed to see, in every report and query.",
+      "url": "https://os.construction/resources/glossary/row-level-security"
+    },
+    {
+      "term": "Sales Cycle",
+      "slug": "sales-cycle",
+      "category": "Analytics",
+      "aka": [
+        "Days to close",
+        "Pursuit cycle time",
+        "Time to win"
+      ],
+      "definition": "How long a pursuit takes from first entry to a win, averaged over won pursuits.",
+      "url": "https://os.construction/resources/glossary/sales-cycle"
+    },
+    {
+      "term": "Schedule Baseline",
+      "slug": "schedule-baseline",
+      "category": "Project management",
+      "aka": [
+        "Baseline schedule",
+        "Reference schedule",
+        "Baseline programme",
+        "As-planned schedule",
+        "Target schedule",
+        "Accepted programme",
+        "Project baseline"
+      ],
+      "definition": "A preserved reference plan used to compare later progress and forecast dates against the agreed planning basis.",
+      "url": "https://os.construction/resources/glossary/schedule-baseline"
+    },
+    {
+      "term": "Schedule Calendar",
+      "slug": "schedule-calendar",
+      "category": "Project management",
+      "aka": [
+        "Activity calendar",
+        "Working calendar",
+        "Project calendar",
+        "Work calendar"
+      ],
+      "definition": "The working-time rules a scheduling calculation uses to place activity durations on actual dates.",
+      "url": "https://os.construction/resources/glossary/schedule-calendar"
+    },
+    {
+      "term": "Schedule of Values (SOV)",
+      "slug": "schedule-of-values",
+      "category": "Billing",
+      "aka": [
+        "SOV",
+        "Billing breakdown",
+        "Activity schedule",
+        "Contract sum analysis"
+      ],
+      "definition": "The breakdown of the contract sum into line items with assigned values, used as the basis for progress billing.",
+      "url": "https://os.construction/resources/glossary/schedule-of-values"
+    },
+    {
+      "term": "Scope of Work",
+      "slug": "scope-of-work",
+      "category": "Contracts",
+      "aka": [
+        "SOW",
+        "Statement of work",
+        "Scope of works",
+        "Work scope",
+        "Scope sheet",
+        "Exhibit A scope"
+      ],
+      "definition": "The written description of the work a contractor or subcontractor must perform, including what is included, what is excluded and the standards it must meet.",
+      "url": "https://os.construction/resources/glossary/scope-of-work"
+    },
+    {
+      "term": "Segregation of duties",
+      "slug": "segregation-of-duties",
+      "category": "Accounting",
+      "aka": [
+        "SoD",
+        "Separation of duties",
+        "Maker-checker",
+        "Four-eyes principle"
+      ],
+      "definition": "Splitting key steps of a transaction, such as entering, approving, paying and reconciling, between different people so no one person can both commit and conceal an error or fraud.",
+      "url": "https://os.construction/resources/glossary/segregation-of-duties"
+    },
+    {
+      "term": "Semantic Layer (Metric Catalog)",
+      "slug": "semantic-layer",
+      "category": "Technology",
+      "aka": [
+        "Metric catalog",
+        "Metrics layer",
+        "Governed metrics"
+      ],
+      "definition": "A governed list of business metrics, each defined once with its formula, unit and allowed groupings, that every dashboard and query reads from.",
+      "url": "https://os.construction/resources/glossary/semantic-layer"
+    },
+    {
+      "term": "Shared Savings (GMP Savings Split)",
+      "slug": "shared-savings",
+      "category": "Contracts",
+      "aka": [
+        "GMP savings split",
+        "Savings clause",
+        "Shared savings clause",
+        "Cost-plus-fee with GMP"
+      ],
+      "definition": "A cost-plus-fee with GMP provision that splits any amount by which final cost comes in under the guaranteed maximum price between owner and contractor.",
+      "url": "https://os.construction/resources/glossary/shared-savings"
+    },
+    {
+      "term": "Single Source of Truth (Data Core)",
+      "slug": "single-source-of-truth",
+      "category": "Technology",
+      "aka": [
+        "SSOT",
+        "Data core",
+        "System of record"
+      ],
+      "definition": "One authoritative record for each piece of data, so every team and report reads the same number instead of copies.",
+      "url": "https://os.construction/resources/glossary/single-source-of-truth"
+    },
+    {
+      "term": "SPI(t)",
+      "slug": "spi-t",
+      "category": "Project management",
+      "aka": [
+        "Schedule Performance Index (time)",
+        "Earned Schedule SPI",
+        "SPIt",
+        "Earned schedule"
+      ],
+      "definition": "Earned Schedule's time-based Schedule Performance Index: earned schedule divided by actual time. Below 1.00 means the work is behind the baseline.",
+      "url": "https://os.construction/resources/glossary/spi-t"
+    },
+    {
+      "term": "Stop Payment Notice",
+      "slug": "stop-payment-notice",
+      "category": "Contracts",
+      "aka": [
+        "Stop notice",
+        "Notice to withhold",
+        "Bonded stop notice",
+        "Stop pay"
+      ],
+      "definition": "A claim served on an owner or construction lender that requires them to withhold enough undisbursed project funds to cover an unpaid sub or supplier.",
+      "url": "https://os.construction/resources/glossary/stop-payment-notice"
+    },
+    {
+      "term": "Store Period Performance",
+      "slug": "store-period-performance",
+      "category": "Project management",
+      "aka": [
+        "Period performance",
+        "Past period actuals",
+        "Actual this period"
+      ],
+      "definition": "A P6 action that records a schedule's actual units and costs, and earned and planned value, into a financial period, so per-period figures survive later updates.",
+      "url": "https://os.construction/resources/glossary/store-period-performance"
+    },
+    {
+      "term": "Stored Materials",
+      "slug": "stored-materials",
+      "category": "Billing",
+      "aka": [
+        "Materials presently stored",
+        "Materials on hand",
+        "Unfixed materials"
+      ],
+      "definition": "Materials delivered and stored on site or in an approved off-site location but not yet installed, which may be billed if the contract allows.",
+      "url": "https://os.construction/resources/glossary/stored-materials"
+    },
+    {
+      "term": "Subcontract",
+      "slug": "subcontract",
+      "category": "Contracts",
+      "aka": [
+        "Sub agreement",
+        "Trade contract",
+        "Sub-contract",
+        "Domestic subcontract",
+        "Subcontract agreement"
+      ],
+      "definition": "A contract between the prime contractor and a trade contractor to perform a defined part of the prime contract's scope.",
+      "url": "https://os.construction/resources/glossary/subcontract"
+    },
+    {
+      "term": "Subcontractor Default Insurance (SDI)",
+      "slug": "subcontractor-default-insurance",
+      "category": "Contracts",
+      "aka": [
+        "SDI"
+      ],
+      "definition": "A policy bought by a general contractor that reimburses it for the costs when an enrolled subcontractor fails to perform.",
+      "url": "https://os.construction/resources/glossary/subcontractor-default-insurance"
+    },
+    {
+      "term": "Subledger",
+      "slug": "subledger",
+      "category": "Accounting",
+      "aka": [
+        "Subsidiary ledger",
+        "Sub-ledger"
+      ],
+      "definition": "A detailed ledger, such as AP, AR, retainage or job cost, whose total ties to a control account in the general ledger.",
+      "url": "https://os.construction/resources/glossary/subledger"
+    },
+    {
+      "term": "Submittal",
+      "slug": "submittal",
+      "category": "Project management",
+      "aka": [
+        "Submittals",
+        "Construction submittal",
+        "Shop drawing",
+        "Shop drawings",
+        "Product data",
+        "Submittal package",
+        "Submission",
+        "Material submittal"
+      ],
+      "definition": "Shop drawings, product data, samples or other documents a contractor sends to the design team for review before buying or installing materials.",
+      "url": "https://os.construction/resources/glossary/submittal"
+    },
+    {
+      "term": "Submittal Register",
+      "slug": "submittal-register",
+      "category": "Project management",
+      "aka": [
+        "Submittal log",
+        "Submittal schedule",
+        "Submittals register",
+        "Submittal tracking log",
+        "Submittal list",
+        "Submittal tracker"
+      ],
+      "definition": "The master list of every submittal a project requires, with spec section, responsible sub, required dates and review status.",
+      "url": "https://os.construction/resources/glossary/submittal-register"
+    },
+    {
+      "term": "Substantial Completion",
+      "slug": "substantial-completion",
+      "category": "Contracts",
+      "aka": [
+        "Practical completion",
+        "Substantial performance",
+        "Beneficial occupancy",
+        "SC"
+      ],
+      "definition": "The point when the work is complete enough for the owner to occupy or use it for its intended purpose.",
+      "url": "https://os.construction/resources/glossary/substantial-completion"
+    },
+    {
+      "term": "Surety",
+      "slug": "surety",
+      "category": "Contracts",
+      "aka": [
+        "Surety company",
+        "Bonding company",
+        "Surety bond",
+        "Surety provider",
+        "Bondsman"
+      ],
+      "definition": "The company that issues construction bonds, guaranteeing to the owner that the contractor will perform and pay, and expecting the contractor to repay any loss.",
+      "url": "https://os.construction/resources/glossary/surety"
+    },
+    {
+      "term": "Suspend and Resume",
+      "slug": "suspend-and-resume",
+      "category": "Project management",
+      "aka": [
+        "Suspend date",
+        "Resume date",
+        "Suspended activity"
+      ],
+      "definition": "Dates that record a pause in started work: the suspend date when it stopped and the resume date when its remaining work restarts.",
+      "url": "https://os.construction/resources/glossary/suspend-and-resume"
+    },
+    {
+      "term": "Takeoff",
+      "slug": "takeoff",
+      "category": "Project management",
+      "aka": [
+        "Quantity takeoff",
+        "Material takeoff",
+        "QTO",
+        "Construction takeoff",
+        "Estimating takeoff",
+        "Bill of quantities",
+        "BoQ"
+      ],
+      "definition": "The process of measuring and counting quantities of materials and work from drawings to build an estimate.",
+      "url": "https://os.construction/resources/glossary/takeoff"
+    },
+    {
+      "term": "Takt Time",
+      "slug": "takt-time",
+      "category": "Project management",
+      "aka": [
+        "Takt",
+        "Takt planning",
+        "Takt train",
+        "Takt zone",
+        "Wagon"
+      ],
+      "definition": "The fixed time each trade gets in each zone in takt planning, so trades move through the building in a steady rhythm, like the carriages of a train.",
+      "url": "https://os.construction/resources/glossary/takt-time"
+    },
+    {
+      "term": "Temporary Certificate of Occupancy (TCO)",
+      "slug": "temporary-certificate-of-occupancy",
+      "category": "Project management",
+      "aka": [
+        "TCO",
+        "Temporary CO",
+        "Temporary C of O",
+        "TCO permit",
+        "Conditional certificate of occupancy"
+      ],
+      "definition": "A time-limited certificate from the building department that allows all or part of a building to be occupied before every item is finished, as long as occupied areas are safe.",
+      "url": "https://os.construction/resources/glossary/temporary-certificate-of-occupancy"
+    },
+    {
+      "term": "Three-Point Estimate",
+      "slug": "three-point-estimate",
+      "category": "Project management",
+      "aka": [
+        "Three-point duration",
+        "O/M/P estimate",
+        "PERT estimate",
+        "Three-point estimating",
+        "Triangular estimate",
+        "Min/most likely/max"
+      ],
+      "definition": "An activity duration given as optimistic, most likely and pessimistic values, used to describe uncertainty for schedule risk analysis.",
+      "url": "https://os.construction/resources/glossary/three-point-estimate"
+    },
+    {
+      "term": "Three-way match",
+      "slug": "three-way-match",
+      "category": "Accounting",
+      "aka": [
+        "3-way match",
+        "Three-way matching"
+      ],
+      "definition": "An AP control that checks an invoice against its purchase order and the receiving record before payment is approved.",
+      "url": "https://os.construction/resources/glossary/three-way-match"
+    },
+    {
+      "term": "Time and Materials Contract",
+      "slug": "time-and-materials-contract",
+      "category": "Contracts",
+      "aka": [
+        "T&M contract",
+        "Time and material",
+        "Force account",
+        "Not-to-exceed (NTE) T&M",
+        "Labor-hour contract",
+        "Daywork",
+        "Dayworks"
+      ],
+      "definition": "A contract where the owner pays for labor at agreed hourly rates plus materials at cost with a markup, usually capped by a not-to-exceed amount.",
+      "url": "https://os.construction/resources/glossary/time-and-materials-contract"
+    },
+    {
+      "term": "Time and Materials Ticket (T&M Ticket)",
+      "slug": "time-and-materials-ticket",
+      "category": "Field",
+      "aka": [
+        "T&M ticket",
+        "T&M tag",
+        "Extra work ticket",
+        "Time and material tickets",
+        "Field work order",
+        "Daywork sheet"
+      ],
+      "definition": "A daily field record of labor hours, materials and equipment used on extra work, signed by the other party as backup for payment.",
+      "url": "https://os.construction/resources/glossary/time-and-materials-ticket"
+    },
+    {
+      "term": "Time Impact Analysis",
+      "slug": "time-impact-analysis",
+      "category": "Project management",
+      "aka": [
+        "TIA",
+        "Time impact study",
+        "Fragnet analysis"
+      ],
+      "definition": "A schedule modeling method that inserts an event into a selected schedule and compares the calculated milestone dates.",
+      "url": "https://os.construction/resources/glossary/time-impact-analysis"
+    },
+    {
+      "term": "Trace Logic",
+      "slug": "trace-logic",
+      "category": "Project management",
+      "aka": [
+        "Logic trace",
+        "Predecessor and successor trace"
+      ],
+      "definition": "A small network diagram of one activity's predecessors and successors, a chosen number of levels deep, used to follow logic through a schedule.",
+      "url": "https://os.construction/resources/glossary/trace-logic"
+    },
+    {
+      "term": "Transmittal",
+      "slug": "transmittal",
+      "category": "Project management",
+      "aka": [
+        "Transmittal letter",
+        "Transmittal form",
+        "Document transmittal",
+        "AIA G810"
+      ],
+      "definition": "A cover record that lists exactly which documents, drawings or samples were sent, to whom, when, how and for what purpose.",
+      "url": "https://os.construction/resources/glossary/transmittal"
+    },
+    {
+      "term": "Trial balance",
+      "slug": "trial-balance",
+      "category": "Accounting",
+      "aka": [
+        "TB",
+        "Adjusted trial balance",
+        "Post-closing trial balance"
+      ],
+      "definition": "A list of every account's debit or credit balance at a date; total debits equal total credits.",
+      "url": "https://os.construction/resources/glossary/trial-balance"
+    },
+    {
+      "term": "Unconditional Lien Waiver",
+      "slug": "unconditional-lien-waiver",
+      "category": "Billing",
+      "aka": [
+        "Unconditional waiver",
+        "Unconditional lien release",
+        "Unconditional waiver and release",
+        "Unconditional waiver and release on progress payment",
+        "Unconditional waiver and release on final payment",
+        "Unconditional progress waiver",
+        "Unconditional final waiver",
+        "Final lien release"
+      ],
+      "definition": "A lien waiver that takes effect immediately on signing, confirming payment has already been received for the stated amount.",
+      "url": "https://os.construction/resources/glossary/unconditional-lien-waiver"
+    },
+    {
+      "term": "Under billing",
+      "slug": "under-billing",
+      "category": "Billing",
+      "aka": [
+        "Underbilling",
+        "Costs and estimated earnings in excess of billings",
+        "CIEB"
+      ],
+      "definition": "When revenue earned to date exceeds billings to date; recorded as an asset called costs and estimated earnings in excess of billings.",
+      "url": "https://os.construction/resources/glossary/under-billing"
+    },
+    {
+      "term": "Uninstalled materials",
+      "slug": "uninstalled-materials",
+      "category": "Accounting",
+      "aka": [
+        "Uninstalled materials adjustment",
+        "Materials not yet installed",
+        "Uninstalled materials ASC 606",
+        "Materials on site"
+      ],
+      "definition": "Materials delivered to or stored for a job but not yet installed; under ASC 606 they can be excluded from cost-to-cost progress and recognized at zero margin.",
+      "url": "https://os.construction/resources/glossary/uninstalled-materials"
+    },
+    {
+      "term": "Union fringe",
+      "slug": "union-fringe",
+      "category": "Accounting",
+      "aka": [
+        "Union fringe benefits",
+        "Fringe benefits",
+        "Union benefits",
+        "Fringe contributions",
+        "Fringe package",
+        "Benefit fund contributions"
+      ],
+      "definition": "Per-hour contributions a union contractor pays into health, pension, annuity and training funds, as set by the collective bargaining agreement.",
+      "url": "https://os.construction/resources/glossary/union-fringe"
+    },
+    {
+      "term": "Unit Price Contract",
+      "slug": "unit-price-contract",
+      "category": "Contracts",
+      "aka": [
+        "Unit-price bid",
+        "Unit price contracting",
+        "Measured contract",
+        "Bid items",
+        "Remeasurement contract",
+        "Measure and value"
+      ],
+      "definition": "A contract where the owner pays a fixed price per unit of work (per cubic yard, linear foot, ton) times the actual quantity installed.",
+      "url": "https://os.construction/resources/glossary/unit-price-contract"
+    },
+    {
+      "term": "Units Percent Complete",
+      "slug": "units-percent-complete",
+      "category": "Project management",
+      "aka": [
+        "Units % complete",
+        "Units % complete type"
+      ],
+      "definition": "Progress measured as actual resource units over the units expected at completion, across an activity's labor and nonlabor assignments.",
+      "url": "https://os.construction/resources/glossary/units-percent-complete"
+    },
+    {
+      "term": "Update Period (Schedule Update)",
+      "slug": "update-period",
+      "category": "Project management",
+      "aka": [
+        "Schedule update",
+        "Update cycle",
+        "Update of record",
+        "Monthly update",
+        "Programme update",
+        "Revised programme"
+      ],
+      "definition": "The interval between two schedule data dates, usually a month, for which progress is recorded, checked, explained in a narrative and submitted for review.",
+      "url": "https://os.construction/resources/glossary/update-period"
+    },
+    {
+      "term": "Use tax",
+      "slug": "use-tax",
+      "category": "Accounting",
+      "aka": [
+        "Consumer use tax",
+        "Use tax accrual"
+      ],
+      "definition": "Tax you owe your state on taxable purchases when the seller didn't charge sales tax, commonly on out-of-state material purchases.",
+      "url": "https://os.construction/resources/glossary/use-tax"
+    },
+    {
+      "term": "User-Defined Field (UDF)",
+      "slug": "user-defined-field",
+      "category": "Project management",
+      "aka": [
+        "UDF",
+        "Custom field"
+      ],
+      "definition": "A custom field added to schedule activities, such as text, a number, a cost, a date or an indicator, for information the standard fields don't hold.",
+      "url": "https://os.construction/resources/glossary/user-defined-field"
+    },
+    {
+      "term": "Value Engineering (VE)",
+      "slug": "value-engineering",
+      "category": "Project management",
+      "aka": [
+        "VE",
+        "Value analysis",
+        "Value management",
+        "Value methodology",
+        "VECP",
+        "Value engineering change proposal"
+      ],
+      "definition": "A structured review of a design to lower cost or improve value without reducing required function, quality or performance.",
+      "url": "https://os.construction/resources/glossary/value-engineering"
+    },
+    {
+      "term": "Variable consideration",
+      "slug": "variable-consideration",
+      "category": "Accounting",
+      "aka": [
+        "Constrained revenue",
+        "Unpriced change orders"
+      ],
+      "definition": "Parts of a contract price that can change, such as unapproved change orders, claims, incentives, shared savings and liquidated damages, included in revenue only when a significant reversal is not probable.",
+      "url": "https://os.construction/resources/glossary/variable-consideration"
+    },
+    {
+      "term": "Wage garnishment",
+      "slug": "wage-garnishment",
+      "category": "Accounting",
+      "aka": [
+        "Wage garnish",
+        "Garnishment",
+        "Garnishment of wages",
+        "Payroll garnishment",
+        "Wage attachment",
+        "Income withholding order",
+        "Wage levy",
+        "Earnings withholding order",
+        "Wage deduction order"
+      ],
+      "definition": "A legal order requiring an employer to withhold part of an employee's earnings and send it to a creditor, a child support agency or a taxing authority.",
+      "url": "https://os.construction/resources/glossary/wage-garnishment"
+    },
+    {
+      "term": "Waiver of Subrogation",
+      "slug": "waiver-of-subrogation",
+      "category": "Contracts",
+      "aka": [
+        "Subrogation waiver",
+        "Waiver of rights of recovery"
+      ],
+      "definition": "An agreement that an insurer, after paying a claim, won't sue the other contracting party to recover what it paid.",
+      "url": "https://os.construction/resources/glossary/waiver-of-subrogation"
+    },
+    {
+      "term": "Warranty Period",
+      "slug": "warranty-period",
+      "category": "Project management",
+      "aka": [
+        "Correction period",
+        "One-year warranty",
+        "Guarantee period",
+        "Defects liability period",
+        "Rectification period",
+        "Defects correction period"
+      ],
+      "definition": "The time after completion during which the contractor must correct defective work, typically one year from substantial completion plus any longer manufacturer or specified warranties.",
+      "url": "https://os.construction/resources/glossary/warranty-period"
+    },
+    {
+      "term": "Weather Allowance",
+      "slug": "weather-allowance",
+      "category": "Project management",
+      "aka": [
+        "Weather days",
+        "Anticipated adverse weather",
+        "Weather calendar"
+      ],
+      "definition": "Working days a schedule sets aside for normal bad weather, usually by month and applied only to weather-sensitive work.",
+      "url": "https://os.construction/resources/glossary/weather-allowance"
+    },
+    {
+      "term": "Webhook",
+      "slug": "webhook",
+      "category": "Technology",
+      "aka": [
+        "HTTP callback",
+        "Event notification"
+      ],
+      "definition": "An automatic message one system sends to a URL you choose the moment a specific event happens, like a change order being approved.",
+      "url": "https://os.construction/resources/glossary/webhook"
+    },
+    {
+      "term": "Weekly Work Plan",
+      "slug": "weekly-work-plan",
+      "category": "Project management",
+      "aka": [
+        "WWP",
+        "Weekly plan",
+        "Commitment plan",
+        "Make-ready"
+      ],
+      "definition": "The set of commitments each trade makes for the coming week in the Last Planner System, drawn from make-ready work in the lookahead and assessed at the end of the week.",
+      "url": "https://os.construction/resources/glossary/weekly-work-plan"
+    },
+    {
+      "term": "Weighted Pipeline",
+      "slug": "weighted-pipeline",
+      "category": "Analytics",
+      "aka": [
+        "Weighted forecast",
+        "Probability-weighted pipeline",
+        "Expected value of pipeline"
+      ],
+      "definition": "The sum of each open pursuit's estimated value multiplied by its probability of winning: a probability-weighted forecast of new work.",
+      "url": "https://os.construction/resources/glossary/weighted-pipeline"
+    },
+    {
+      "term": "WH-347",
+      "slug": "wh-347",
+      "category": "Accounting",
+      "aka": [
+        "Certified payroll form",
+        "Statement of compliance"
+      ],
+      "definition": "The US Department of Labor's optional form for the weekly certified payroll that contractors on Davis-Bacon covered projects submit.",
+      "url": "https://os.construction/resources/glossary/wh-347"
+    },
+    {
+      "term": "Win Rate",
+      "slug": "win-rate",
+      "category": "Analytics",
+      "aka": [
+        "Close rate",
+        "Hit rate (sales)",
+        "Bid-win ratio"
+      ],
+      "definition": "Pursuits won divided by pursuits decided (won plus lost). Open pursuits are left out.",
+      "url": "https://os.construction/resources/glossary/win-rate"
+    },
+    {
+      "term": "Windows Analysis",
+      "slug": "windows-analysis",
+      "category": "Project management",
+      "aka": [
+        "MIP 3.3",
+        "MIP 3.4",
+        "MIP 3.5",
+        "Contemporaneous period analysis",
+        "Modified or recreated multiple base",
+        "Observational dynamic analysis"
+      ],
+      "definition": "A retrospective delay analysis that measures how the forecast completion moved in each period between consecutive schedule updates, and why.",
+      "url": "https://os.construction/resources/glossary/windows-analysis"
+    },
+    {
+      "term": "WIP schedule",
+      "slug": "wip-schedule",
+      "category": "Analytics",
+      "aka": [
+        "WIP report",
+        "Work-in-progress schedule",
+        "Work in progress report",
+        "WIP schedule construction",
+        "Construction WIP report",
+        "Schedule of contracts in progress",
+        "Contracts in progress schedule",
+        "Percent complete schedule"
+      ],
+      "definition": "A monthly report that compares each open job's earned revenue to its billings to show over billing, under billing and projected profit.",
+      "url": "https://os.construction/resources/glossary/wip-schedule"
+    },
+    {
+      "term": "Work Breakdown Structure",
+      "slug": "work-breakdown-structure",
+      "category": "Project management",
+      "aka": [
+        "WBS",
+        "Work breakdown",
+        "WBS code",
+        "WBS node"
+      ],
+      "definition": "A hierarchy that breaks the whole scope of a project into smaller, manageable pieces of work, used to organize the schedule, the budget and progress reporting.",
+      "url": "https://os.construction/resources/glossary/work-breakdown-structure"
+    },
+    {
+      "term": "Wrap-Up Insurance (OCIP / CCIP)",
+      "slug": "wrap-up-insurance",
+      "category": "Contracts",
+      "aka": [
+        "OCIP",
+        "CCIP",
+        "Owner-controlled insurance program",
+        "Contractor-controlled insurance program",
+        "Wrap-up",
+        "Controlled insurance program"
+      ],
+      "definition": "A single insurance program that covers the owner, GC and enrolled subcontractors for a project, bought by the owner (OCIP) or the contractor (CCIP).",
+      "url": "https://os.construction/resources/glossary/wrap-up-insurance"
+    }
+  ]
+}

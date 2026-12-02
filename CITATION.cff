@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link to the source page."
+title: "Construction glossary"
+abstract: "Plain-English definitions of construction contract, billing, accounting, scheduling and closeout terms."
+type: dataset
+authors:
+  - name: "Construction OS, Inc. (os.construction)"
+    website: "https://os.construction"
+license: CC-BY-4.0
+url: "https://os.construction/resources/glossary"
+date-released: "2026-12-02"
+keywords:
+  - construction
+  - glossary
+  - construction management
+  - construction accounting
+  - education
