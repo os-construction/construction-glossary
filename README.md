@@ -270,4 +270,4 @@ Plain-English definitions of construction contract, billing, accounting, schedul
 
 Maintained by [os.construction](https://os.construction), construction software that keeps project management, project financials and company accounting on one record. This repository holds only the public reference data the website already publishes. The data is free to use under CC BY 4.0. Please credit "os.construction" and link to the source page.
 
-Found an error, a newer amendment or a missing source? [Open an issue](../../issues/new) with the statute link. Corrections from contractors, credit managers and construction attorneys are welcome, and accepted corrections are credited in the changelog.
+Found an error, a newer amendment or a missing source? [Open an issue](../../issues/new) with a source link. Corrections from contractors, credit managers and construction attorneys are welcome, and accepted corrections are credited in the changelog.
