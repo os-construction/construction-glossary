@@ -1,5 +1,7 @@
 # Construction glossary (239 terms)
 
+Also published on [Hugging Face](https://huggingface.co/datasets/os-construction/construction-glossary) and [Kaggle](https://www.kaggle.com/datasets/osconstruction/construction-glossary-239-terms); this repository is the canonical copy.
+
 Plain-English definitions of construction contract, billing, accounting, scheduling and closeout terms, as an open dataset: term, aliases (including UK and Canadian equivalents), category, a one-sentence definition and a link to the full article with examples, diagrams and FAQs.
 
 - Browse it: **https://os.construction/resources/glossary**
